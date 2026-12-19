@@ -298,3 +298,20 @@ def test_general_eligibility_after_order(store, question):
         planner.plan("Can I return the headphones from it?", {"order_id": "ORD-1042"})["intent"]
         == "return"
     )
+
+
+def test_uncertain_cannot_act(store):
+    from orderdesk.v4 import V4Planner
+
+    class Unsure(V4Planner):
+        def __init__(self):
+            pass
+
+        def predict(self, message):
+            return "return", 0.41
+
+    session = Session("alice", order_id="ORD-1042", pending={"token": "old"})
+    reply = Desk(store, Unsure()).chat(session, "Return ORD-1042 headphones")
+    assert reply["status"] == "uncertain"
+    assert not session.pending and not store.returns("alice")
+    assert [e["stage"] for e in reply["trace"]] == ["planning", "plan"]

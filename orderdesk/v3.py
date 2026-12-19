@@ -27,12 +27,12 @@ class V3Planner(MLXPlanner):
     name = "Qwen 3B + LoRA v3 (PEFT)"
     config = dict(model=MODEL, revision=REV, archive_sha256=ARCHIVE_SHA)
 
-    def __init__(self):
+    def __init__(self, adapter=ADAPTER):
         import torch
         from peft import PeftModel
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
-        if not (ADAPTER / "adapter_model.safetensors").exists():
+        if not (adapter / "adapter_model.safetensors").exists():
             raise FileNotFoundError("Install the adapter with python -m orderdesk.v3 ARCHIVE")
         metadata = json.loads((ROOT / "artifacts/colab-v3.json").read_text())
         self.system, self.labels = metadata["system"], metadata["labels"]
@@ -44,12 +44,10 @@ class V3Planner(MLXPlanner):
             dtype=torch.float16 if gpu else torch.float32,
             device_map={"": "cuda" if gpu else "cpu"},
         )
-        self.model = PeftModel.from_pretrained(base, str(ADAPTER)).eval()
+        self.model = PeftModel.from_pretrained(base, str(adapter)).eval()
         self.choices = [self.tok.encode(c, add_special_tokens=False)[0] for c in "ABCDEF"]
 
-    def classify(self, messages):
-        import torch
-
+    def logits(self, messages):
         prompts = [
             self.tok.apply_chat_template(
                 [dict(role="system", content=self.system), dict(role="user", content=text)],
@@ -61,8 +59,13 @@ class V3Planner(MLXPlanner):
         inputs = self.tok(prompts, padding=True, add_special_tokens=False, return_tensors="pt").to(
             self.model.device
         )
+        return self.model(**inputs, logits_to_keep=1).logits[:, -1, self.choices].float()
+
+    def classify(self, messages):
+        import torch
+
         with torch.inference_mode():
-            scores = self.model(**inputs, logits_to_keep=1).logits[:, -1, self.choices].float()
+            scores = self.logits(messages)
         return [self.labels[i] for i in scores.argmax(-1).tolist()]
 
     def generate(self, system, payload):

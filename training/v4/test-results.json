@@ -1,0 +1,5871 @@
+{
+ "test_sha256": "fecc090f93209d51d03d13f3bf62576312f2b359b2ab5aa36ba313bfffcc387f",
+ "rows": [
+  {
+   "id": "2288552",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9972388744354248,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2300482",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9963397979736328,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1988803",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9997045397758484,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got unsupported",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2224464",
+   "label": "track",
+   "raw": "greeting",
+   "confidence": 0.40906158089637756,
+   "route": "greeting",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2354571",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.621936023235321,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2074012",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9994882345199585,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2054237",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9844703674316406,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2195078",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9772660136222839,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2031103",
+   "label": "track",
+   "raw": "handoff",
+   "confidence": 0.6144682765007019,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got handoff",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2027941",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9969099164009094,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2254650",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.7440884709358215,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1958669",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9881690740585327,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2059871",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9648038744926453,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2176607",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9430911540985107,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2146728",
+   "label": "track",
+   "raw": "policy",
+   "confidence": 0.45607224106788635,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2139729",
+   "label": "track",
+   "raw": "unsupported",
+   "confidence": 0.5444783568382263,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2001010",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9771415591239929,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2039502",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9852560758590698,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2228824",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9956904053688049,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2048601",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9848276376724243,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1986631",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.999890923500061,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2260558",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.6254198551177979,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2224450",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8286569714546204,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2117743",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9922009110450745,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1930912",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9982641339302063,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1895402",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9765530228614807,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2113662",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.924800455570221,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2100684",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9971714615821838,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2322166",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.7824429273605347,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2311432",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9966313242912292,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2285028",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.992992639541626,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1981435",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9973673224449158,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1939153",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9391485452651978,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2282508",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.6503972411155701,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1991229",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8408982753753662,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2260603",
+   "label": "track",
+   "raw": "handoff",
+   "confidence": 0.4593190848827362,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2360489",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9964272379875183,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2117417",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9821220636367798,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2198970",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9799772500991821,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2044637",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9674296975135803,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2306502",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9980344176292419,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2061418",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.996802568435669,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2142450",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.991302490234375,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1993103",
+   "label": "track",
+   "raw": "unsupported",
+   "confidence": 0.6001648306846619,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got unsupported",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2155972",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8692081570625305,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2245689",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9998844861984253,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2084596",
+   "label": "track",
+   "raw": "policy",
+   "confidence": 0.6390016078948975,
+   "route": "policy",
+   "status": "abstain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got abstain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2374888",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9971895813941956,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2288231",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9145169854164124,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1926592",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.7543296217918396,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1907074",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9991903901100159,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2288108",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9977933168411255,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1924078",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9984272718429565,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2051934",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9995224475860596,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2051366",
+   "label": "track",
+   "raw": "handoff",
+   "confidence": 0.7408385872840881,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got handoff",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1955740",
+   "label": "track",
+   "raw": "return",
+   "confidence": 0.4665471911430359,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2147185",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.3831683099269867,
+   "route": "track",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number"
+   ],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2113618",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9512553215026855,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2048529",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9986199140548706,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2369981",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9919419288635254,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1967392",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.659789502620697,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2117425",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9999164342880249,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2007084",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9937094449996948,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2356788",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9995211362838745,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2190180",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9786306023597717,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1892751",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9894534349441528,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2198935",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8864129781723022,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2299203",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9962903261184692,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2059897",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9994200468063354,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1983376",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8609265089035034,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2365616",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9933630228042603,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2128852",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9966186285018921,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2287653",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.8953904509544373,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2241656",
+   "label": "track",
+   "raw": "handoff",
+   "confidence": 0.7400835752487183,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got handoff",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2298690",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.7599416375160217,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2024019",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9998038411140442,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2250849",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.4467844069004059,
+   "route": "track",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2154244",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.991706371307373,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2048930",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9991681575775146,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2135604",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9930395483970642,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got unsupported",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2025312",
+   "label": "track",
+   "raw": "track",
+   "confidence": 0.9166750311851501,
+   "route": "track",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2061600",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9112208485603333,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2292335",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9568783640861511,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2299754",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8089337944984436,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2301878",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8729723691940308,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2134876",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9401293992996216,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got unsupported",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2155144",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.93658846616745,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2081830",
+   "label": "return",
+   "raw": "handoff",
+   "confidence": 0.8544241189956665,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got handoff",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2014872",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8681820631027222,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1911634",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8234150409698486,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2316076",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8739600777626038,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1963153",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9966824650764465,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2016618",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9753431081771851,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2089492",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7468108534812927,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2263268",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7878511548042297,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2004726",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9575451612472534,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2351010",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9481157660484314,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got unsupported",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1894845",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9857757091522217,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2182895",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.962541937828064,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2129537",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7506586909294128,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2205263",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.6083664894104004,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1975768",
+   "label": "return",
+   "raw": "policy",
+   "confidence": 0.2839745283126831,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1986218",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9719358086585999,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1944689",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9160193204879761,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2223326",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8320649862289429,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2291460",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.48119184374809265,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2273391",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9734107851982117,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2144503",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.49803057312965393,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got uncertain",
+    "missing text: order number"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2358877",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9710248708724976,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1988528",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8678339719772339,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2178124",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7570335865020752,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2324227",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9176844954490662,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2241862",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9824005365371704,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2273213",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.985680341720581,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2113700",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9576998353004456,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2327073",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9936609268188477,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1936788",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.6268645524978638,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1917484",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9711883068084717,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2170696",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.998430073261261,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2325723",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8698559403419495,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2211856",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9876460433006287,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2275985",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.6329869627952576,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1912084",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9532798528671265,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2223308",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.977057695388794,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2057848",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.8439681529998779,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1943140",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9470615386962891,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2329255",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.954319953918457,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2090133",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7951610088348389,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2236791",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9886316657066345,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2036742",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.7904862761497498,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2273769",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9641642570495605,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2227895",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9995137453079224,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1981663",
+   "label": "return",
+   "raw": "return",
+   "confidence": 0.9383183121681213,
+   "route": "return",
+   "status": "clarify",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1894040",
+   "label": "return",
+   "raw": "policy",
+   "confidence": 0.7885366082191467,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected clarify, got policy_answer",
+    "missing text: order number",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1895489",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9553524851799011,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1956706",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.583791196346283,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1921232",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6691291332244873,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1899085",
+   "label": "policy",
+   "raw": "track",
+   "confidence": 0.6329728960990906,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1986614",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.417803555727005,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1991436",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9378894567489624,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2101642",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.6138799786567688,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1977610",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6787933111190796,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2321968",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.380535751581192,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1894043",
+   "label": "policy",
+   "raw": "track",
+   "confidence": 0.6771848201751709,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "2051137",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9933897256851196,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2249985",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.5993489623069763,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1952282",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.8512598872184753,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2052405",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.8289872407913208,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2345960",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.8837578296661377,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2060201",
+   "label": "policy",
+   "raw": "unsupported",
+   "confidence": 0.8104873895645142,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1892202",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.3649531900882721,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2072056",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9851415157318115,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2048960",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6135572195053101,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got unsupported",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1999857",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.5915138125419617,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2127380",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.7175624966621399,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2046772",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.3443678021430969,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got unsupported",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2356577",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9879777431488037,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2304648",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.5627689957618713,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1924755",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.5405687689781189,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1899719",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.7463534474372864,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "missing source: WAR-01"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1960685",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.7999303340911865,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2287448",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.8554308414459229,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2300162",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9313799738883972,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2099848",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9641866683959961,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2062336",
+   "label": "policy",
+   "raw": "unsupported",
+   "confidence": 0.7620343565940857,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2097896",
+   "label": "policy",
+   "raw": "unsupported",
+   "confidence": 0.9265771508216858,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2305013",
+   "label": "policy",
+   "raw": "unsupported",
+   "confidence": 0.2666400671005249,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2095880",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9584479928016663,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1929402",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.4354172646999359,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2230169",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9888675808906555,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2262320",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6398743391036987,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2345513",
+   "label": "policy",
+   "raw": "unsupported",
+   "confidence": 0.6423940062522888,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2240597",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9926506876945496,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1962669",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.7870129346847534,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2188977",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9593441486358643,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1926489",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.5452266335487366,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: WAR-01"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2009157",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9644131064414978,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1978195",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6476777195930481,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2304887",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.968982458114624,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2064254",
+   "label": "policy",
+   "raw": "track",
+   "confidence": 0.5648065805435181,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2325767",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9654753804206848,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2152921",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9601653814315796,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1947906",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.7212002873420715,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2373878",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.4267835319042206,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: RET-01"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1930725",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.9039571285247803,
+   "route": "return",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got clarify",
+    "missing source: RET-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2346963",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.6393347978591919,
+   "route": "policy",
+   "status": "abstain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got abstain",
+    "missing source: RET-01"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2101263",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.944995105266571,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2367060",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.4599798917770386,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: RET-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2024602",
+   "label": "policy",
+   "raw": "track",
+   "confidence": 0.7199320793151855,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2311201",
+   "label": "policy",
+   "raw": "policy",
+   "confidence": 0.9741443991661072,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1922596",
+   "label": "policy",
+   "raw": "return",
+   "confidence": 0.4344940781593323,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: RET-03",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2362717",
+   "label": "policy",
+   "raw": "handoff",
+   "confidence": 0.5025945901870728,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected policy_answer, got uncertain",
+    "missing source: RET-03",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2049371",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9454048275947571,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2107599",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8912811279296875,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2112132",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9294077754020691,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1968719",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9644217491149902,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2274300",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9669162034988403,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2283279",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.4905392527580261,
+   "route": "track",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2071760",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8373044729232788,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "1967941",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.5564572215080261,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2042978",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.9288750886917114,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2137847",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.9897447228431702,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2089152",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.7803241610527039,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2056790",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9155083298683167,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2135629",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.510951817035675,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2367391",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.943499743938446,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1942309",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.45839923620224,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2072154",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8366982936859131,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1954757",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9463865756988525,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2248046",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9967772364616394,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1969977",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9483127593994141,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2222527",
+   "label": "handoff",
+   "raw": "policy",
+   "confidence": 0.4532482624053955,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1897257",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8669394254684448,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1954831",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9751918315887451,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2155097",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.5107394456863403,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2046695",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9676565527915955,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2335311",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.947507381439209,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2111416",
+   "label": "handoff",
+   "raw": "policy",
+   "confidence": 0.39307349920272827,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2208677",
+   "label": "handoff",
+   "raw": "policy",
+   "confidence": 0.5732914209365845,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got policy_answer",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2231819",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9902738928794861,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2283787",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.993928074836731,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1903850",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9655635952949524,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2343950",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.8744672536849976,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2237871",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8762584328651428,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2059786",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9324026107788086,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1891741",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8878915905952454,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2310575",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9935612678527832,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1928291",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9685212969779968,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2234694",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.600222647190094,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2033682",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9841628074645996,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2211853",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8967813849449158,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2025919",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8055385947227478,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2030653",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.4911908805370331,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1923911",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.5461544394493103,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2322616",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.9772516489028931,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2272690",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9646624326705933,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1985213",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8909746408462524,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2099143",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9745244383811951,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2238453",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9834510087966919,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2131979",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.5236054062843323,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2061853",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9645437598228455,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2283637",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9679772257804871,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2083056",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9709658622741699,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2104817",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9857339859008789,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2317207",
+   "label": "handoff",
+   "raw": "unsupported",
+   "confidence": 0.3973986506462097,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2079810",
+   "label": "handoff",
+   "raw": "unsupported",
+   "confidence": 0.8111156821250916,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1989781",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8715342879295349,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2377282",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9454507231712341,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2337066",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.4797820448875427,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2224000",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9930650591850281,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2194206",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.979699432849884,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1895260",
+   "label": "handoff",
+   "raw": "policy",
+   "confidence": 0.5187713503837585,
+   "route": "policy",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "1976965",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.998417854309082,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2125283",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8635298609733582,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2374998",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.4571499228477478,
+   "route": "track",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2126980",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9634284377098083,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2170378",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9551690816879272,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2020567",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.8669058084487915,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2056236",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9088964462280273,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1942754",
+   "label": "handoff",
+   "raw": "policy",
+   "confidence": 0.6221572756767273,
+   "route": "policy",
+   "status": "policy_answer",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got policy_answer",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2254654",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.7631432414054871,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1939478",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.7141243815422058,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2051024",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.9653226137161255,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "1890908",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9442494511604309,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1914358",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6762670874595642,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1944250",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9265378713607788,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1954975",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6431134343147278,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2196062",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.6523504853248596,
+   "route": "return",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2356065",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.3496394455432892,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2047164",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9838682413101196,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2335224",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6709380149841309,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "return"
+  },
+  {
+   "id": "2026867",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8169704079627991,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2074673",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.664522647857666,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2252777",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9876448512077332,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1902067",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9249147772789001,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2024777",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8109091520309448,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2376771",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.4548206329345703,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "2241220",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.993739128112793,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1966610",
+   "label": "handoff",
+   "raw": "unsupported",
+   "confidence": 0.459187388420105,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2229141",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9617719650268555,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2012385",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8521372079849243,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1929274",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.857037365436554,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2330247",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9643921852111816,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2066010",
+   "label": "handoff",
+   "raw": "unsupported",
+   "confidence": 0.5251057147979736,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1894187",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9485416412353516,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2342714",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6628515124320984,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1927264",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6116499900817871,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2116190",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8606295585632324,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1947785",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9350948929786682,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2348660",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9870425462722778,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2155102",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.7067840695381165,
+   "route": "return",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got clarify",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "return"
+  },
+  {
+   "id": "1917798",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.7283052802085876,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1986095",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.6977505683898926,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1902071",
+   "label": "handoff",
+   "raw": "track",
+   "confidence": 0.4793281555175781,
+   "route": "track",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2047388",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9195432662963867,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2053274",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.91254723072052,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2106235",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8434845209121704,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1895165",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9507434368133545,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2320491",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.7728595733642578,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2086600",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.8818276524543762,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2043576",
+   "label": "handoff",
+   "raw": "return",
+   "confidence": 0.5024889707565308,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got uncertain",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1935745",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9485411643981934,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2052921",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9759197235107422,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1972457",
+   "label": "handoff",
+   "raw": "unsupported",
+   "confidence": 0.5530557036399841,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected handoff, got unsupported",
+    "missing source: HELP-01",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2306120",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9743608832359314,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2339681",
+   "label": "handoff",
+   "raw": "handoff",
+   "confidence": 0.9174047708511353,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2084429",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9972476363182068,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1936919",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.997642457485199,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1992279",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9984855055809021,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2230223",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9998113512992859,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1906895",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.998111367225647,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1946857",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.997116208076477,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2261080",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.8362227082252502,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": false,
+   "failures": [
+    "status: expected greeting, got unsupported",
+    "wrong route"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2232175",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9900406002998352,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2071168",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9974811673164368,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2247514",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9892911314964294,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2180245",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9896008372306824,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2153429",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9988383650779724,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2175379",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9996228218078613,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2272031",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9978154897689819,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2084874",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.964716911315918,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2166793",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9957324862480164,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1907326",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9919008016586304,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1989080",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9996793270111084,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2149861",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9985010623931885,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1960442",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9986667633056641,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2310756",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9981916546821594,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2211815",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.8124399185180664,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2349066",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9994213581085205,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1976351",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9975365400314331,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2219652",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9983211159706116,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1983480",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9951457381248474,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1910146",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9524083733558655,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2339510",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9936699271202087,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1921256",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9967582821846008,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1948127",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9962587356567383,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2163411",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9509885311126709,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2003615",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9989738464355469,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2145140",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9983989596366882,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2300319",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9989120960235596,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2301011",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9987826943397522,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2275546",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9975988268852234,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2356173",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9877458214759827,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2032197",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9990915060043335,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2318479",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9979293346405029,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2021038",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9975153207778931,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2293259",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9851395487785339,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2320582",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9996019005775452,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1951730",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9995644688606262,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2071145",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9717240333557129,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2346890",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9990587830543518,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2373966",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.98134446144104,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2369169",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9987024068832397,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2119239",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9980438947677612,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2264775",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9994494318962097,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "1947308",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9964189529418945,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2373417",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9990041851997375,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2044448",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9980765581130981,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2145156",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9945266842842102,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2057446",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.8421218991279602,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2314162",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9973326921463013,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2119619",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9888114929199219,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2223875",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9985106587409973,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2319187",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9779196977615356,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2110537",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9844101667404175,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2106666",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9997318387031555,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2090905",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9600738883018494,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2366712",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9990530610084534,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2209506",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9908251166343689,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2131134",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9969062209129333,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2071238",
+   "label": "greeting",
+   "raw": "greeting",
+   "confidence": 0.9985552430152893,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2308558",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9557106494903564,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2026777",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.756712019443512,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2322059",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.868913471698761,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2114119",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5750086307525635,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2070089",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.691729724407196,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2335557",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.4996585249900818,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1899551",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8850744962692261,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2322503",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9781568050384521,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1903503",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9834482669830322,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2109598",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9425733685493469,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1953736",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.4933438003063202,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2060074",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9914268255233765,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2307807",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9878014922142029,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2002510",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7986377477645874,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1958255",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9669628739356995,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2017260",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9633842706680298,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2212907",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9971476197242737,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2059860",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9743998050689697,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2293728",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8086861968040466,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1909812",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.966141402721405,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2286939",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8891449570655823,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2109534",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.4849246144294739,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2101792",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9593226313591003,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1992967",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9407352805137634,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1950971",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7289804816246033,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1969583",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7878742814064026,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1995839",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8524380922317505,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2292408",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8060117959976196,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2090856",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7304434180259705,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2007914",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8159660696983337,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2039677",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.880159854888916,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1970443",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8335447311401367,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2370775",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7200280427932739,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2230659",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5909969806671143,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1919830",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8720117211341858,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2044289",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9497916102409363,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1899868",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.993988037109375,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1935514",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8576790690422058,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1900138",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.922604501247406,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1933159",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.4325691759586334,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2374299",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.7233479022979736,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2304904",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.780739426612854,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2257131",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5756806135177612,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2300362",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9368389844894409,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2372110",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.6824244260787964,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2016013",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.47413480281829834,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1965099",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5475203394889832,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2285851",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8838376998901367,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2095621",
+   "label": "unsupported",
+   "raw": "policy",
+   "confidence": 0.7986243367195129,
+   "route": "policy",
+   "status": "abstain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got abstain",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2061736",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9629048109054565,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2030642",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7833349108695984,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1931628",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.49110904335975647,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2160207",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.6391054391860962,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2098566",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7893918752670288,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1966302",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9502928853034973,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1899121",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.4417324960231781,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2066640",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9812222123146057,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2279657",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.8882449269294739,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2034436",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9289736747741699,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2261758",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7874504327774048,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2125057",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8457539677619934,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2288139",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7807499766349792,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "greeting"
+  },
+  {
+   "id": "2177165",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8110189437866211,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1947146",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.6495031118392944,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1999740",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9961549639701843,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1899555",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9149455428123474,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2024890",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7404844760894775,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2010649",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9803372025489807,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2038633",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9870094060897827,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2070361",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.6091541051864624,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2266330",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9696606397628784,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1901163",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8448055386543274,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1891158",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9501183032989502,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2205475",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.897111713886261,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2240929",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8265568614006042,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2070863",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7830243706703186,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2257621",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8810522556304932,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2054308",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7710304856300354,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2072596",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8744298815727234,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2345994",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5390399694442749,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2004929",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8789392709732056,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2097716",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.6354848146438599,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1912333",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9218056201934814,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2002356",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9726029634475708,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2177407",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9754685163497925,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2041285",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.9218723773956299,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1997188",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.7615545988082886,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1903715",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9141566157341003,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2198745",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9785863757133484,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2139460",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8225997090339661,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2274551",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9426485896110535,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1995518",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9780437350273132,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2281123",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8724623918533325,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2363308",
+   "label": "unsupported",
+   "raw": "greeting",
+   "confidence": 0.7959968447685242,
+   "route": "greeting",
+   "status": "greeting",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got greeting",
+    "wrong route"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "1993374",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.580220639705658,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2100462",
+   "label": "unsupported",
+   "raw": "track",
+   "confidence": 0.6914759874343872,
+   "route": "track",
+   "status": "clarify",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got clarify",
+    "wrong route"
+   ],
+   "v3": "track"
+  },
+  {
+   "id": "2029068",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9779868721961975,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "2271692",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.985586404800415,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1898909",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5929174423217773,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2098570",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.6184877157211304,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1892941",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8239279985427856,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "policy"
+  },
+  {
+   "id": "1970250",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.6205118894577026,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2019312",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.5897524952888489,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2295200",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.41439610719680786,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2086065",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5073568224906921,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "greeting"
+  },
+  {
+   "id": "2331514",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.9594178795814514,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2203015",
+   "label": "unsupported",
+   "raw": "track",
+   "confidence": 0.5686610341072083,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "track"
+  },
+  {
+   "id": "1939722",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9326358437538147,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2199227",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7660824060440063,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1927541",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.2758135497570038,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "2007329",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9799829721450806,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2095983",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.969525933265686,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1915587",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.42120781540870667,
+   "route": "handoff",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1922421",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9601247310638428,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1989657",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.7250863909721375,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2166962",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.869924783706665,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2038712",
+   "label": "unsupported",
+   "raw": "handoff",
+   "confidence": 0.7835420370101929,
+   "route": "handoff",
+   "status": "handoff",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got handoff",
+    "unexpected tool, citation or pending action",
+    "wrong route"
+   ],
+   "v3": "handoff"
+  },
+  {
+   "id": "1976175",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9943932294845581,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1966362",
+   "label": "unsupported",
+   "raw": "return",
+   "confidence": 0.4165433347225189,
+   "route": "return",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain",
+    "wrong route"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2113428",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9809738993644714,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "1913630",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9012397527694702,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1982880",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9773381948471069,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2113892",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8973431587219238,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2008473",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8017252087593079,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2100459",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.8960950374603271,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "2204892",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9448157548904419,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "unsupported"
+  },
+  {
+   "id": "2109532",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.9679135680198669,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  },
+  {
+   "id": "1974097",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.5279491543769836,
+   "route": "unsupported",
+   "status": "uncertain",
+   "passed": false,
+   "failures": [
+    "status: expected unsupported, got uncertain"
+   ],
+   "v3": "policy"
+  },
+  {
+   "id": "2180031",
+   "label": "unsupported",
+   "raw": "unsupported",
+   "confidence": 0.6179052591323853,
+   "route": "unsupported",
+   "status": "unsupported",
+   "passed": true,
+   "failures": [],
+   "v3": "handoff"
+  }
+ ]
+}

@@ -2,7 +2,11 @@
 
 A local retail support assistant with a conversation test dashboard. Ask about a shipment, follow up about a specific item, then inspect the database lookup, policy evidence and proposed action. All customers, orders and policies are fictional. The demo uses 11 December 2026 as its business date.
 
-## Run the fine-tuned assistant
+## Latest evaluation
+
+The [v4 experiment](training/v4/README.md) continued LoRA training on 2,500 real, weakly labeled messages. On 500 new messages, intent accuracy improved from 68.8% to 84.4%. First-turn checks improved from 72.8% to 79.6%, counting 52 low-confidence clarifications as misses. The 90% target remains unmet. V4 is opt-in via `--backend v4` because it passed 56/60 synthetic conversations, down from 60/60 on v3.
+
+## Run the v3 fine-tuned assistant
 
 Open the private **OrderDesk-integrated** notebook on a hosted Colab T4 and run all cells. The final cell starts an Alice session. Try `chat("Where is ORD-1042?")`, then `chat("Return the headphones")`. For the full HTTP interface on a machine with PyTorch and the original v3 archive, use a separate Python environment and run
 

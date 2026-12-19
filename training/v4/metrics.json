@@ -1,0 +1,24 @@
+{
+  "before": 198,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.790091598534584,
+      "correct": 218
+    },
+    {
+      "epoch": 2,
+      "loss": 0.60547394374609,
+      "correct": 239
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4864467464238405,
+      "correct": 231
+    }
+  ],
+  "chosen": 2,
+  "threshold": 0.55,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+}

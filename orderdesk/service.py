@@ -102,6 +102,11 @@ class Desk:
                 "I couldn't interpret that reliably. Please rephrase, or ask a support specialist. No action was taken.",
             )
         event("plan", **plan)
+        if plan.get("needs_clarification"):
+            return finish(
+                "uncertain",
+                "I'm unsure what you need. Are you tracking an order, returning an item, asking about a policy or requesting a specialist? No action was taken.",
+            )
         if plan["intent"] == "unsupported":
             return finish("unsupported", OUT_OF_SCOPE)
         # Resolve explicit identifiers in the user's text independently of the model.

@@ -128,6 +128,9 @@ class MLXPlanner:
         intent = (
             self.generate(SYSTEM, {"context": state, "message": message}).strip().lower().strip(".")
         )
+        return self.resolve_intent(message, state, intent)
+
+    def resolve_intent(self, message, state, intent):
         text = message.lower()
         # A general eligibility question should not continue a prior return.
         if (
