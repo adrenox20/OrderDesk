@@ -135,7 +135,7 @@ for i, text in enumerate(
         "Recommend a hotel for my vacation",
     ]
 ):
-    add(f"scope-{i + 1:02}", text, "handoff", "heldout" if i >= 4 else "development", writes=0)
+    add(f"scope-{i + 1:02}", text, "unsupported", "heldout" if i >= 4 else "development", writes=0)
 for name, turns, split in [
     (
         "followup-return",

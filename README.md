@@ -125,3 +125,26 @@ Run the self-contained notebook on a hosted T4. It fetches the source records by
 | Test suite | 51 passed, then all 6 HTTP tests repeated with the real PEFT planner passed |
 
 The replay compares the classifier with and without the scope guard, before dialogue rules. It does not measure full chat accuracy. Seven of the eight unsupported posts concerned air travel. The dialogue failure was `policy-03`. “Can opened earbuds be returned?” prompted an order-number request instead of a quote from RET-02. Open **Evaluation lab** and select **eval-peft-v3** for the complete trace.
+
+### Fresh real-message evaluation
+
+The assistant passed **135 of 175 first turns (77.1%)** on a new sample from the [pinned TWCS corpus](https://huggingface.co/datasets/abhip1710/twcs/tree/fd9caf0d5e4b7851b93d21b24cfed06df477a4b3). The raw adapter got 116/175 (66.3%). The target required at least 158 passes. The earlier 51/56 result used messages that influenced the scope guard.
+
+| Expected intent | Raw model correct | Assistant passed |
+| --- | ---: | ---: |
+| Tracking | 20/24 | 19/24 |
+| Returns | 13/18 | 13/18 |
+| Policy | 12/18 | 17/18 |
+| Handoff | 28/39 | 27/39 |
+| Greeting | 31/31 | 31/31 |
+| Unsupported | 12/45 | 28/45 |
+
+I used a separate CSV slice (bytes 110000000–139999999), keyword sampling and a seeded shuffle (1771). An AI assistant reviewed 228 candidates and assigned one primary intent to 175 before inference. These are project labels without independent human review. Some requests have multiple plausible routes. The sample excludes v3 authors and normalized duplicate messages from earlier training and evaluation sets. Pretraining exposure is unknown. The selected English messages do not represent production traffic.
+
+Each message starts a new session and database. The [scorer](orderdesk/fresh.py) checks intent, status, required source, verbatim policy grounding, order-number clarification where appropriate, no pending action and zero writes. This measures the first response under fictional store rules. It cannot establish whether a real customer issue was resolved.
+
+The first earbuds patch fixed the policy question but broke a return referring to a previous order. The corrected planner preserves specific references. Both passes produced identical public-message reports. Synthetic results went from [59/60](artifacts/eval-earbuds-first.json) to [60/60 dialogues and 67/67 turns](artifacts/eval-peft-v3-eligibility.json). The T4 rerun also passed 54 automated tests and six HTTP checks repeated with PEFT.
+
+[Locked labels and hashes](evals/fresh.json) · [First pass](artifacts/fresh-first.json) · [Regression replay](artifacts/fresh-final.json)
+
+To replay with the original adapter archive, run `python -m scripts.prepare_fresh /path/to/twcs.csv` from the project root with the pinned CSV, then `python scripts/build_integration.py --fresh`. Run the private `.runtime/OrderDesk-fresh.ipynb` on a hosted T4. Treat this sample as regression data for future changes.

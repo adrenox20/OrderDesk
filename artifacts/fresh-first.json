@@ -1,0 +1,2042 @@
+{
+  "manifest_sha256": "d43ece0a232282b2f4befa2ac965f3615383426e7ebc826721406a0a4ef8abf1",
+  "rows": [
+    {
+      "id": "801530",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "746627",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "822673",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "791266",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "796451",
+      "label": "track",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected clarify, got handoff",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "682459",
+      "label": "track",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected clarify, got handoff",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "831031",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "733709",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "787899",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "763961",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "807318",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "783810",
+      "label": "track",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected clarify, got handoff",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "688879",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "710046",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "715361",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "695160",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "830467",
+      "label": "track",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected clarify, got abstain",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "832671",
+      "label": "track",
+      "raw": "track",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [
+        "status: expected clarify, got unsupported",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "726764",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "697862",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "825852",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "843388",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "678469",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "839846",
+      "label": "track",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "792891",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "754993",
+      "label": "return",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected clarify, got handoff",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "837128",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "832927",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "831643",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "764124",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "776096",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "785667",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "820402",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "757720",
+      "label": "return",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-03"
+      ],
+      "failures": [
+        "status: expected clarify, got policy_answer",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "785840",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "791922",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "700775",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "796814",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "768744",
+      "label": "return",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected clarify, got handoff",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "829908",
+      "label": "return",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "835538",
+      "label": "return",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [
+        "status: expected clarify, got greeting",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "836957",
+      "label": "return",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-01"
+      ],
+      "failures": [
+        "status: expected clarify, got policy_answer",
+        "missing text: order number",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "734259",
+      "label": "handoff",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "807093",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "673521",
+      "label": "handoff",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "717176",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "724924",
+      "label": "handoff",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got unsupported",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "703944",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "699207",
+      "label": "handoff",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-01"
+      ],
+      "failures": [
+        "status: expected handoff, got policy_answer",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "753479",
+      "label": "handoff",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "770406",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "751710",
+      "label": "handoff",
+      "raw": "return",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-03"
+      ],
+      "failures": [
+        "status: expected handoff, got policy_answer",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "818511",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-03"
+      ],
+      "failures": [
+        "status: expected handoff, got policy_answer",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "819296",
+      "label": "handoff",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "800130",
+      "label": "handoff",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [
+        "status: expected handoff, got policy_answer",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "756166",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [
+        "status: expected handoff, got policy_answer",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "726403",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "832394",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "760641",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "766918",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "842644",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "827556",
+      "label": "handoff",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "681256",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "668393",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "786796",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "728045",
+      "label": "handoff",
+      "raw": "track",
+      "route": "track",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected handoff, got clarify",
+        "missing source: HELP-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "747867",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "723206",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "777275",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "763136",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "679109",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "753769",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "674812",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "679233",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "773201",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "688744",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "673562",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "825456",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "747132",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "779129",
+      "label": "handoff",
+      "raw": "return",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "689005",
+      "label": "handoff",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "823815",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "684421",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "425538",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "748503",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "802133",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "694449",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "763409",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "794961",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "676219",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "791318",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "724309",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "708043",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "810522",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "732690",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "753967",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "786019",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "802899",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "848057",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "793502",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "767089",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "836570",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "693609",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "831504",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "721788",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "807521",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "722362",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "111262",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "743769",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "788675",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "836251",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "765602",
+      "label": "greeting",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "766822",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "823620",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "844023",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "728607",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got abstain",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "729602",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "849060",
+      "label": "unsupported",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got clarify",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "758458",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "841929",
+      "label": "unsupported",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got clarify",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "780063",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "726692",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "677590",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "702448",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "805408",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "826962",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "766419",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "720837",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "816284",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "809614",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "700419",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "759152",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "825438",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "840274",
+      "label": "unsupported",
+      "raw": "track",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "738654",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got abstain",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "840831",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "780994",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "815993",
+      "label": "unsupported",
+      "raw": "track",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "729951",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "685511",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "778693",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "handoff",
+      "status": "handoff",
+      "sources": [
+        "HELP-01"
+      ],
+      "failures": [
+        "status: expected unsupported, got handoff",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "740195",
+      "label": "unsupported",
+      "raw": "track",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "717228",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "849299",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "678701",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "781480",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got abstain",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "834637",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "684551",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got abstain",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "826615",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "814623",
+      "label": "unsupported",
+      "raw": "policy",
+      "route": "policy",
+      "status": "abstain",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got abstain",
+        "unexpected tool, citation or pending action",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "763728",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "805155",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "686900",
+      "label": "unsupported",
+      "raw": "greeting",
+      "route": "greeting",
+      "status": "greeting",
+      "sources": [],
+      "failures": [
+        "status: expected unsupported, got greeting",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "846761",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "681314",
+      "label": "unsupported",
+      "raw": "unsupported",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "802635",
+      "label": "unsupported",
+      "raw": "handoff",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "741326",
+      "label": "unsupported",
+      "raw": "track",
+      "route": "unsupported",
+      "status": "unsupported",
+      "sources": [],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "697240",
+      "label": "policy",
+      "raw": "return",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "765367",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "689478",
+      "label": "policy",
+      "raw": "return",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "763623",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "758703",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "784764",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "768332",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "675400",
+      "label": "policy",
+      "raw": "return",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "779590",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "808205",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "731709",
+      "label": "policy",
+      "raw": "return",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "845812",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "693985",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "711334",
+      "label": "policy",
+      "raw": "handoff",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "772006",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "WAR-01"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "772735",
+      "label": "policy",
+      "raw": "return",
+      "route": "return",
+      "status": "clarify",
+      "sources": [],
+      "failures": [
+        "status: expected policy_answer, got clarify",
+        "missing source: RET-01",
+        "wrong route"
+      ],
+      "passed": false
+    },
+    {
+      "id": "690891",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-03"
+      ],
+      "failures": [],
+      "passed": true
+    },
+    {
+      "id": "762458",
+      "label": "policy",
+      "raw": "policy",
+      "route": "policy",
+      "status": "policy_answer",
+      "sources": [
+        "RET-03"
+      ],
+      "failures": [],
+      "passed": true
+    }
+  ]
+}

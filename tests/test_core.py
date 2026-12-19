@@ -264,3 +264,37 @@ def test_model_rejects_without_lookup(store):
     assert reply["status"] == "unsupported"
     assert not reply["sources"]
     assert [e["stage"] for e in reply["trace"]] == ["planning", "plan"]
+
+
+@pytest.mark.parametrize(
+    "question",
+    [
+        "Can opened earbuds be returned?",
+        "Are sealed earbuds returnable?",
+        "Can I return unopened headphones?",
+    ],
+)
+def test_general_eligibility_after_order(store, question):
+    from orderdesk.model import MLXPlanner
+
+    class PredictedReturn(MLXPlanner):
+        name = "forced return"
+
+        def __init__(self):
+            pass
+
+        def generate(self, system, payload):
+            return "return"
+
+    planner = PredictedReturn()
+    session = Session("alice", order_id="ORD-1042", history=[dict(status="clarify")])
+    reply = Desk(store, planner).chat(session, question)
+    assert reply["status"] == "policy_answer"
+    assert reply["sources"][0]["id"] == "RET-02"
+    assert not reply["pending"]
+    for specific in ["Can my opened earbuds be returned?", "Can earbuds on ORD-1045 be returned?"]:
+        assert planner.plan(specific, {})["intent"] == "return"
+    assert (
+        planner.plan("Can I return the headphones from it?", {"order_id": "ORD-1042"})["intent"]
+        == "return"
+    )

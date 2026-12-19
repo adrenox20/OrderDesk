@@ -129,6 +129,16 @@ class MLXPlanner:
             self.generate(SYSTEM, {"context": state, "message": message}).strip().lower().strip(".")
         )
         text = message.lower()
+        # A general eligibility question should not continue a prior return.
+        if (
+            not re.search(r"\b(?:ord-\d+|my|these|those|this|mine|it|them|that|the order)\b", text)
+            and re.search(r"\b(?:earbuds|headphones|keyboards?|opened|sealed|unopened)\b", text)
+            and re.search(
+                r"\b(?:be returned|returnable|eligible for (?:a )?return|can i return|return policy)\b",
+                text,
+            )
+        ):
+            return validate_plan(json.dumps(dict(intent="policy", query=message[:300])))
         items = re.findall(r"\b(headphones|keyboard|earbuds)\b", text)
         if len(set(items)) > 1:
             return validate_plan(json.dumps(dict(intent="return", query=message[:300])))
@@ -169,7 +179,7 @@ class MLXPlanner:
         topics = [
             ("WAR-01", r"warranty|damage|defect"),
             ("RET-03", r"refund|pickup"),
-            ("RET-02", r"earbuds|sealed|opened"),
+            ("RET-02", r"earbuds|headphones|keyboard|sealed|opened"),
             ("RET-01", r"return|sent back"),
             ("SHIP-01", r"shipping|delivery|dispatch"),
         ]
