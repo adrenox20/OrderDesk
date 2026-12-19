@@ -1,0 +1,11 @@
+{
+  "customers": [{"id":"alice","name":"Alice · demo customer"},{"id":"bob","name":"Bob · demo customer"}],
+  "orders": [
+    {"id":"ORD-1042","customer_id":"alice","status":"delivered","delivered":"2026-12-03","eta":null,"items":[{"id":"headphones","name":"Studio headphones","condition":"opened"},{"id":"keyboard","name":"Compact keyboard","condition":"unopened"}]},
+    {"id":"ORD-1043","customer_id":"alice","status":"in_transit","delivered":null,"eta":"2026-12-14","items":[{"id":"keyboard","name":"Compact keyboard","condition":"unopened"}]},
+    {"id":"ORD-1044","customer_id":"alice","status":"delivered","delivered":"2026-10-15","eta":null,"items":[{"id":"headphones","name":"Studio headphones","condition":"unopened"}]},
+    {"id":"ORD-1045","customer_id":"alice","status":"delivered","delivered":"2026-12-05","eta":null,"items":[{"id":"earbuds","name":"Wireless earbuds","condition":"opened"}]},
+    {"id":"ORD-1046","customer_id":"alice","status":"delayed","delivered":null,"eta":"2026-12-10","items":[{"id":"headphones","name":"Studio headphones","condition":"unopened"}]},
+    {"id":"ORD-2042","customer_id":"bob","status":"delivered","delivered":"2026-12-07","eta":null,"items":[{"id":"earbuds","name":"Wireless earbuds","condition":"unopened"}]}
+  ]
+}
