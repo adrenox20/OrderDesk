@@ -112,10 +112,13 @@ def handler(app: App):
                             returns=app.desk.store.returns(session.customer),
                         ),
                     )
+                if self.path == "/api/demo":
+                    demo = ROOT / "artifacts/demo.json"
+                    return self.json(200, json.loads(demo.read_text()) if demo.exists() else [])
                 if self.path == "/api/evaluations":
                     records = []
                     for file in sorted((ROOT / "artifacts").glob("eval-*.json")):
-                        records.append(json.loads(file.read_text()))
+                        records.append(dict(json.loads(file.read_text()), label=file.stem))
                     return self.json(200, records)
                 files = {"/": "index.html", "/app.js": "app.js", "/styles.css": "styles.css"}
                 if self.path.split("?")[0] in files:
@@ -141,6 +144,16 @@ def handler(app: App):
                     token = app.new_session(data.get("customer", "alice"))
                     return self.json(200, {"customer": data.get("customer", "alice")}, cookie=token)
                 session = self.session()
+                if self.path == "/api/smoke":
+                    from .evaluation import run
+
+                    if not app.capacity.acquire(blocking=False):
+                        return self.json(429, {"error": "Server busy"})
+                    try:
+                        with app.desk.model_lock:
+                            return self.json(200, run(app.desk.planner, "smoke"))
+                    finally:
+                        app.capacity.release()
                 if self.path not in ("/api/chat", "/api/confirm", "/api/cancel"):
                     return self.json(404, {"error": "Not found"})
                 if not session.lock.acquire(blocking=False):
@@ -206,13 +219,28 @@ def handler(app: App):
     return Handler
 
 
+class LocalWorker:
+    def __init__(self):
+        from concurrent.futures import ThreadPoolExecutor
+
+        self.pool = ThreadPoolExecutor(max_workers=1)
+        self.model = self.pool.submit(MLXPlanner).result()
+        self.name = self.model.name
+
+    def plan(self, message, state):
+        return self.pool.submit(self.model.plan, message, state).result()
+
+    def select(self, query, documents):
+        return self.model.select(query, documents)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--backend", choices=["mlx", "rules"], default="mlx")
     parser.add_argument("--port", type=int, default=8090)
     parser.add_argument("--db", type=Path, default=ROOT / ".runtime/orders.sqlite")
     args = parser.parse_args()
-    planner = MLXPlanner() if args.backend == "mlx" else RulesPlanner()
+    planner = LocalWorker() if args.backend == "mlx" else RulesPlanner()
     app = App(Desk(Store(args.db), planner))
     server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(app))
     server.daemon_threads = True

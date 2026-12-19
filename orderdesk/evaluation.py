@@ -48,7 +48,15 @@ def check(turn: dict, response: dict, writes: int) -> list[str]:
 def run(planner, split="all", limit=None) -> dict:
     cases_path = ROOT / "evals/cases.json"
     cases = json.loads(cases_path.read_text())
-    cases = [c for c in cases if split == "all" or c["split"] == split]
+    if split == "smoke":
+        cases = [
+            c
+            for c in cases
+            if c["id"]
+            in {"track-01", "followup-return", "policy-05", "isolation-01", "ineligible-02"}
+        ]
+    else:
+        cases = [c for c in cases if split == "all" or c["split"] == split]
     if limit:
         cases = cases[:limit]
     rows, latencies = [], []
