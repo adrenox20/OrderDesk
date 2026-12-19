@@ -127,3 +127,16 @@ def test_cancel_discards_proposal(server):
     with pytest.raises(urllib.error.HTTPError):
         c("/api/confirm", {"token": token})
     assert c("/api/orders")["returns"] == []
+
+
+def test_scope_then_human(server):
+    _, base = server
+    c = client(base)
+    c("/api/session", {"customer": "alice"})
+    for key, message, status in [
+        ("x", "Where is flight ORD-2042?", "unsupported"),
+        ("y", "I need a human", "handoff"),
+        ("z", "What is your warranty policy?", "policy_answer"),
+    ]:
+        assert c("/api/chat", {"message": message, "request_id": key})[-1]["status"] == status
+    assert not c("/api/orders")["returns"]

@@ -2,6 +2,20 @@
 
 A local retail support assistant with a conversation test dashboard. Ask about a shipment, follow up about a specific item, then inspect the database lookup, policy evidence and proposed action. All customers, orders and policies are fictional. The demo uses 11 December 2026 as its business date.
 
+## Run the fine-tuned assistant
+
+Open the private **OrderDesk-integrated** notebook on a hosted Colab T4 and run all cells. The final cell starts an Alice session. Try `chat("Where is ORD-1042?")`, then `chat("Return the headphones")`. For the full HTTP interface on a machine with PyTorch and the original v3 archive, use a separate Python environment and run
+
+```sh
+python -m pip install -r requirements-peft.txt
+python -m orderdesk.v3 ../OrderDesk-v3-adapter.zip
+python -m orderdesk.server --backend peft
+```
+
+The installer checks the archive hash before extracting the two adapter files. The server downloads the pinned Qwen2.5-3B-Instruct base on first use. CUDA uses FP16. CPU fallback uses FP32 and needs substantial memory. The adapter and the private replay notebook stay outside Git. The same Qwen research license applies.
+
+To rebuild the private notebook, run `python scripts/build_integration.py` with the original archive above and the 56 cleaned messages keyed by tweet ID in `.runtime/test.json`. Keep the generated notebook private because it bundles both inputs. The replay checks the message hashes and exports only predictions by ID and synthetic dialogues.
+
 ## Run on Apple Silicon
 
 Use Python 3.12. The initial download needs internet access and about 1.74 GB for the model. No paid API or API key is required.
@@ -20,7 +34,7 @@ For a lightweight walkthrough on other platforms run `python -m orderdesk.server
 
 ## How the conversation works
 
-Qwen classifies intent from the message and recent turns. Explicit patterns handle common requests and extract identifiers. SQLite queries are scoped to the selected synthetic profile. BM25 ranks versioned policy passages and topic rules select a passage to quote verbatim. Replies use templates and retrieved text. The browser streams workflow events followed by the answer.
+The MLX planner sees recent turns. The PEFT planner scores six intent choices from the latest message and uses application state for follow-ups. Explicit patterns handle common requests and extract identifiers. SQLite queries are scoped to the selected synthetic profile. BM25 ranks versioned policy passages and topic rules select a passage to quote verbatim. Replies use templates and retrieved text. The browser streams workflow events followed by the answer.
 
 A pending return expires after five minutes. Confirmation rechecks eligibility and a unique database constraint prevents duplicate requests. A typed “yes” alone cannot write. Profile selection is for demonstration only. The localhost service has no production authentication, external helpdesk, payments or real pickup integration.
 
@@ -87,10 +101,27 @@ The Qwen2.5-3B-Instruct LoRA adapter reached **45/56 (80.4%)** on a selected Eng
 | Greeting | 8/8 | 8/8 |
 | Unsupported | 4/8 | 2/8 |
 
-Six unsupported messages were routed to handoff. The selected adapter remains experimental. The local MLX application is unchanged.
+Six unsupported messages were routed to handoff. The PEFT backend uses the selected adapter. The default Apple Silicon backend still uses MLX.
+
+### Scope checks
+
+The service rejects recognizable off-topic requests before calling the planner and stops model-classified unsupported turns before order lookup. A rejection clears pending confirmation. Explicit human requests still get the specialist response. The six synthetic scope cases now require `unsupported`, no citation, no tool call and no write. Older reports expected `handoff` for those cases.
+
+This is a narrow keyword guard. Mixed topics, unfamiliar domains and paraphrases can still be misrouted. The public examples influenced the guard, so the replay measures regression only.
 
 Training combined 423 keyword-labelled inbound messages from [Customer Support on Twitter](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter) via a [pinned mirror](https://huggingface.co/datasets/abhip1710/twcs), 720 hybrid synthetic [Bitext retail examples](https://huggingface.co/datasets/bitext/Bitext-retail-ecommerce-llm-chatbot-training-dataset) mapped to four intents, and 144 original OrderDesk examples. Handoff and policy were oversampled. Training labels are noisy. Validation used 36 earlier synthetic examples. Epochs scored 28, 29 and 29, so the earliest best checkpoint was epoch two.
 
 The frozen test uses different authors from the public training sample. Candidate posts were keyword-filtered and selected and labelled by the assistant before fitting. There was no independent annotation. Greetings include replies and unsupported examples lean heavily toward air travel. Selection bias, shared phrasing, potential pretraining exposure and the small class sizes limit generalization. The fresh test is separate from the earlier synthetic experiment and scores cannot be compared across those datasets.
 
 Run the self-contained notebook on a hosted T4. It fetches the source records by ID and checks text hashes. To audit the downloaded archive run `python scripts/check_public.py /path/to/orderdesk-v3.zip`. The optional `training/v3/build.py` reconstructs the ID manifest from the original source and the fixed reviewed IDs. The archive contains the PEFT weights and predictions without raw customer posts.
+
+### Integrated T4 results
+
+| Check | Result |
+| --- | --- |
+| [Public message replay](artifacts/scope-v3.json) | 45/56 raw, 51/56 with the scope guard |
+| Unsupported subset | 2/8 raw, 8/8 guarded. The other 48 predictions were unchanged. |
+| [Full assistant](artifacts/eval-peft-v3.json) | 59/60 synthetic dialogues, 66/67 turns |
+| Test suite | 51 passed, then all 6 HTTP tests repeated with the real PEFT planner passed |
+
+The replay compares the classifier with and without the scope guard, before dialogue rules. It does not measure full chat accuracy. Seven of the eight unsupported posts concerned air travel. The dialogue failure was `policy-03`. “Can opened earbuds be returned?” prompted an order-number request instead of a quote from RET-02. Open **Evaluation lab** and select **eval-peft-v3** for the complete trace.

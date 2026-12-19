@@ -25,6 +25,9 @@ class Session:
     lock: threading.Lock = field(default_factory=threading.Lock)
 
 
+OUT_OF_SCOPE = "I can only help with store orders, returns and policies. No action was taken."
+
+
 class Desk:
     def __init__(self, store: Store, planner: Planner):
         self.store = store
@@ -76,6 +79,11 @@ class Desk:
                 "Use the confirmation button to create the return for the item shown. No request has been created yet.",
             )
         session.pending = None
+        from .scope import outside_scope
+
+        if outside_scope(message):
+            event("scope_rejected")
+            return finish("unsupported", OUT_OF_SCOPE)
         event("planning", description="Interpreting the request locally")
         try:
             with self.model_lock:
@@ -94,6 +102,8 @@ class Desk:
                 "I couldn't interpret that reliably. Please rephrase, or ask a support specialist. No action was taken.",
             )
         event("plan", **plan)
+        if plan["intent"] == "unsupported":
+            return finish("unsupported", OUT_OF_SCOPE)
         # Resolve explicit identifiers in the user's text independently of the model.
         ids = list(dict.fromkeys(re.findall(r"\bORD-\d{4}\b", message.upper())))
         if len(ids) > 1:
@@ -126,7 +136,7 @@ class Desk:
                 "greeting",
                 "Hello! I can track an order, explain our policies, or help prepare a return. Which would you like?",
             )
-        if intent in ("unsupported", "handoff"):
+        if intent == "handoff":
             return finish(
                 "handoff",
                 "That needs a support specialist. This demo can track orders, explain policies and prepare returns; it has not opened a real support ticket.",

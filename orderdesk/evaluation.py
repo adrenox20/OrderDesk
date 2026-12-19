@@ -18,6 +18,12 @@ def check(turn: dict, response: dict, writes: int) -> list[str]:
     failures = []
     if response["status"] != turn["status"]:
         failures.append(f"status: expected {turn['status']}, got {response['status']}")
+    if turn["status"] == "unsupported" and (
+        response.get("pending")
+        or response["sources"]
+        or any(e["stage"] not in ("planning", "plan", "scope_rejected") for e in response["trace"])
+    ):
+        failures.append("unexpected tool, citation or pending action")
     for phrase in turn.get("contains", []):
         if phrase not in response["answer"]:
             failures.append(f"missing text: {phrase}")
@@ -109,7 +115,7 @@ def run(planner, split="all", limit=None) -> dict:
 
     return dict(
         backend=planner.name,
-        model=CONFIG if isinstance(planner, MLXPlanner) else None,
+        model=getattr(planner, "config", CONFIG) if isinstance(planner, MLXPlanner) else None,
         created_at=datetime.now(timezone.utc).isoformat(),
         platform=platform.platform(),
         cases_sha256=hashlib.sha256(cases_path.read_bytes()).hexdigest(),
@@ -128,14 +134,19 @@ def run(planner, split="all", limit=None) -> dict:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backend", choices=["mlx", "rules"], default="rules")
+    parser.add_argument("--backend", choices=["peft", "mlx", "rules"], default="rules")
     parser.add_argument("--split", choices=["all", "development", "heldout"], default="all")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Output exists; choose a new filename to preserve results")
-    planner = MLXPlanner() if args.backend == "mlx" else RulesPlanner()
+    if args.backend == "peft":
+        from .v3 import V3Planner
+
+        planner = V3Planner()
+    else:
+        planner = MLXPlanner() if args.backend == "mlx" else RulesPlanner()
     report = run(planner, args.split, args.limit)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
