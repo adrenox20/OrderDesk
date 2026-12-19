@@ -1,0 +1,11 @@
+Trainable parameters: 0.040% (1.247M/3085.939M)
+Starting training..., iters: 42
+Iter 1: Val loss 6.741, Val took 3.960s
+Iter 7: Train loss 2.431, Learning Rate 2.000e-04, It/sec 0.715, Tokens/sec 3.166, Trained Tokens 31, Peak mem 2.385 GB
+Iter 14: Train loss 3.734, Learning Rate 2.000e-04, It/sec 0.531, Tokens/sec 2.352, Trained Tokens 62, Peak mem 2.445 GB
+Iter 21: Train loss 9.612, Learning Rate 2.000e-04, It/sec 0.660, Tokens/sec 2.921, Trained Tokens 93, Peak mem 2.445 GB
+Iter 28: Train loss 3.604, Learning Rate 2.000e-04, It/sec 0.059, Tokens/sec 0.255, Trained Tokens 123, Peak mem 2.445 GB
+Iter 35: Train loss 9.205, Learning Rate 2.000e-04, It/sec 1.419, Tokens/sec 5.878, Trained Tokens 152, Peak mem 2.445 GB
+Iter 42: Val loss 4.287, Val took 5.007s
+Iter 42: Train loss 7.036, Learning Rate 2.000e-04, It/sec 1.296, Tokens/sec 5.553, Trained Tokens 182, Peak mem 2.445 GB
+Iter 42: Saved adapter weights to .runtime/adapter/adapters.safetensors and .runtime/adapter/0000042_adapters.safetensors.

@@ -112,6 +112,14 @@ def handler(app: App):
                             returns=app.desk.store.returns(session.customer),
                         ),
                     )
+                if self.path == "/api/intent":
+                    return self.json(
+                        200,
+                        [
+                            json.loads(p.read_text())
+                            for p in sorted((ROOT / "artifacts").glob("intent-*.json"))
+                        ],
+                    )
                 if self.path == "/api/demo":
                     demo = ROOT / "artifacts/demo.json"
                     return self.json(200, json.loads(demo.read_text()) if demo.exists() else [])
@@ -120,7 +128,12 @@ def handler(app: App):
                     for file in sorted((ROOT / "artifacts").glob("eval-*.json")):
                         records.append(dict(json.loads(file.read_text()), label=file.stem))
                     return self.json(200, records)
-                files = {"/": "index.html", "/app.js": "app.js", "/styles.css": "styles.css"}
+                files = {
+                    "/": "index.html",
+                    "/app.js": "app.js",
+                    "/lab.js": "lab.js",
+                    "/styles.css": "styles.css",
+                }
                 if self.path.split("?")[0] in files:
                     file = ROOT / "web" / files[self.path.split("?")[0]]
                     self.send_headers(200, mimetypes.guess_type(file)[0] or "text/plain")
@@ -220,11 +233,11 @@ def handler(app: App):
 
 
 class LocalWorker:
-    def __init__(self):
+    def __init__(self, adapter=False):
         from concurrent.futures import ThreadPoolExecutor
 
         self.pool = ThreadPoolExecutor(max_workers=1)
-        self.model = self.pool.submit(MLXPlanner).result()
+        self.model = self.pool.submit(MLXPlanner, adapter).result()
         self.name = self.model.name
 
     def plan(self, message, state):
@@ -236,11 +249,11 @@ class LocalWorker:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backend", choices=["mlx", "rules"], default="mlx")
+    parser.add_argument("--backend", choices=["mlx", "rules", "lora"], default="mlx")
     parser.add_argument("--port", type=int, default=8090)
     parser.add_argument("--db", type=Path, default=ROOT / ".runtime/orders.sqlite")
     args = parser.parse_args()
-    planner = LocalWorker() if args.backend == "mlx" else RulesPlanner()
+    planner = LocalWorker(args.backend == "lora") if args.backend != "rules" else RulesPlanner()
     app = App(Desk(Store(args.db), planner))
     server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(app))
     server.daemon_threads = True

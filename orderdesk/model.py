@@ -85,7 +85,7 @@ class RulesPlanner:
 class MLXPlanner:
     name = CONFIG["model"]
 
-    def __init__(self):
+    def __init__(self, adapter=False):
         from huggingface_hub import snapshot_download
         from mlx_lm import load
         from mlx_lm.sample_utils import make_sampler
@@ -97,7 +97,11 @@ class MLXPlanner:
             local_files_only=True,
             allow_patterns=["*.json", "*.safetensors", "*.txt", "*.model", "LICENSE", "README.md"],
         )
-        self.model, self.tokenizer = load(path)
+        self.model, self.tokenizer = load(
+            path, adapter_path=str(ROOT / ".runtime/adapter") if adapter else None
+        )
+        if adapter:
+            self.name += " + LoRA"
         self.sampler = make_sampler(temp=0)
 
     def generate(self, system: str, payload: dict) -> str:

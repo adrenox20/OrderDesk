@@ -42,3 +42,24 @@ The first Qwen planner produced malformed JSON and passed 25/36 development case
 ## HTTP interface
 
 Start a session with POST /api/session and a JSON customer field of alice or bob. Keep the session cookie. POST /api/chat takes message and a unique request_id and returns NDJSON. POST /api/confirm requires the pending token. POST /api/cancel discards a proposal. GET /api/orders shows the selected profile's orders and receipts. GET /api/evaluations lists saved runs. POST /api/smoke runs the five checks.
+
+## Multilingual intent experiment
+
+The adapter targets only six-way intent recognition. Its input is a single synthetic message with empty conversation state. The test set contains two messages per intent in each of English, Hindi and Hinglish. The score measures exact label agreement after removing surrounding whitespace, case and trailing periods. The app still replies in English. English read-aloud uses a local browser voice when available.
+
+On the tested 8 GB Mac, stop the server before training. Run these commands sequentially after installing and downloading the model.
+
+```sh
+python train.py
+python compare.py
+python compare.py --adapter
+python -m orderdesk.server --backend lora
+```
+
+Training uses 42 synthetic messages, with six separate validation messages in Hindi. Each of the six intent groups contributes seven training messages and one validation message. The validation split is linguistically skewed. The 36 test messages are separate from both. All examples are author-created and can share vocabulary. No external annotators or customer transcripts were involved.
+
+MLX trains low-rank updates on the last three layers of the frozen four-bit Qwen checkpoint. Prompt masking limits the loss to the answer. Training uses 42 updates, batch size one, seed 17 and learning rate 0.0002. Weights remain in .runtime/adapter locally. Repeating the commands replaces the local adapter and comparison files. The default server uses the base checkpoint. Use Evaluation lab to inspect original predictions next to adapted ones, including invalid labels. These classification scores measure a different task from the 60-dialogue application suite.
+
+**Pilot result.** The original model matched 18/36 labels and the rank-8 adapter matched 6/36. Validation loss decreased from 6.741 to 4.287, but classification got worse. The adapter remains experimental. The sample is too small to isolate the cause. For another training experiment, balance validation by language and reserve new test messages before changing hyperparameters.
+
+Open [the offline walkthrough](OrderDesk-demo.html) in a browser to review saved conversations, failures and paired predictions without installing dependencies. Regenerate it with `python scripts/showcase.py`.
