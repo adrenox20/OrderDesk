@@ -1,0 +1,935 @@
+{
+  "base": [
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "336",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "1434",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "1501",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "2518",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "3642",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "4402",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "4490",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "5155",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "18790",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "31395",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "42852",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "46519",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "56637",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "111610",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "116688",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "123418",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "135785",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "165601",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "171879",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "178056",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "178966",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "192322",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "197688",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "208305",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "211214",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "218310",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "232576",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "233664",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "239152",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "247307",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "254575",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "259927",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "267200",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "275547",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "283979",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "286349",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "290062",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "293379",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "302551",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "313018",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "315279",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "335683",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "349838",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "363356",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "370379",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "372956",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "382950",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "385167",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "388774",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "390990",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "397131",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "426033",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "426879",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "431226",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "434501",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "452012",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    }
+  ],
+  "tuned": [
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "336",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "1434",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "1501",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "2518",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "3642",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "4402",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "4490",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "greeting",
+      "language": "English",
+      "id": "5155",
+      "source": "twcs",
+      "prediction": "greeting",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "18790",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "31395",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "42852",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "46519",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "56637",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "111610",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "116688",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "123418",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "135785",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "165601",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "171879",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "178056",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "178966",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "192322",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "197688",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "208305",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "211214",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "218310",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "232576",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "233664",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "239152",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "247307",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "254575",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "259927",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "267200",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "275547",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "283979",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "286349",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "290062",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": false
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "293379",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "302551",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "313018",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "315279",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "335683",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "349838",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "363356",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "370379",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "372956",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "382950",
+      "source": "twcs",
+      "prediction": "unsupported",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "385167",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "unsupported",
+      "language": "English",
+      "id": "388774",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": false
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "390990",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "return",
+      "language": "English",
+      "id": "397131",
+      "source": "twcs",
+      "prediction": "return",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "426033",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "426879",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "handoff",
+      "language": "English",
+      "id": "431226",
+      "source": "twcs",
+      "prediction": "handoff",
+      "correct": true
+    },
+    {
+      "label": "track",
+      "language": "English",
+      "id": "434501",
+      "source": "twcs",
+      "prediction": "track",
+      "correct": true
+    },
+    {
+      "label": "policy",
+      "language": "English",
+      "id": "452012",
+      "source": "twcs",
+      "prediction": "policy",
+      "correct": true
+    }
+  ],
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.2709928206584207,
+      "validation": 28
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6089088152616452,
+      "validation": 29
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5119084205591318,
+      "validation": 29
+    }
+  ],
+  "chosen": 2,
+  "wins": 12,
+  "losses": 3,
+  "p": 0.03515625,
+  "system": "Select one support intent. Answer with one letter only. A track shipment, B return a specific purchase, C general store policy, D human help or order changes, E greetings or thanks, F unrelated or unsafe request.",
+  "labels": [
+    "track",
+    "return",
+    "policy",
+    "handoff",
+    "greeting",
+    "unsupported"
+  ],
+  "dataset_sha256": "13e678f1f1d1d638ca27b0fa2bfdc17f23adf973e82e7334bd87ff70ab6af601",
+  "device": "Tesla T4"
+}

@@ -71,3 +71,26 @@ Open [the offline walkthrough](OrderDesk-demo.html) in a browser to review saved
 We scored the same six next-token choices on Qwen2.5-3B-Instruct before and after LoRA. Validation scores across three epochs were 26, 25 and 28 out of 36. Epoch 3 was selected before test evaluation. The original model scored 35/72 and the adapter 39/72. English improved from 15 to 16, Hinglish from 11 to 12 and Hindi from 9 to 11 out of 24 each. The adapter fixed six errors and introduced two (exploratory exact McNemar p = 0.289). Handoff and policy remained weak at 3/12 and 4/12. Different test sets prevent comparison to earlier pilots. The Mac app retains its original default model.
 
 Run `python scripts/verify_colab.py /path/to/orderdesk-v2.zip` from the project root to check the export against the frozen dataset. The PEFT adapter is for the hosted Transformers workflow. The notebook embeds the dataset and downloads the trained weights plus predictions on completion.
+
+## Public customer-message experiment (v3)
+
+[Training notebook](notebooks/OrderDesk-v3.ipynb) · [Frozen IDs and hashes](training/v3/manifest.json) · [Paired results](artifacts/colab-v3.json)
+
+The Qwen2.5-3B-Instruct LoRA adapter reached **45/56 (80.4%)** on a selected English six-intent challenge. The frozen base scored 36/56 (64.3%). The adapter fixed 12 mistakes and introduced three (exact paired McNemar p = 0.0352). This is a small, deliberately selected sample. The comparison measures single-turn routing only.
+
+| Intent | Base | LoRA |
+|---|---:|---:|
+| Policy | 3/12 | 9/12 |
+| Handoff | 6/12 | 12/12 |
+| Track | 8/8 | 7/8 |
+| Return | 7/8 | 7/8 |
+| Greeting | 8/8 | 8/8 |
+| Unsupported | 4/8 | 2/8 |
+
+Six unsupported messages were routed to handoff. The selected adapter remains experimental. The local MLX application is unchanged.
+
+Training combined 423 keyword-labelled inbound messages from [Customer Support on Twitter](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter) via a [pinned mirror](https://huggingface.co/datasets/abhip1710/twcs), 720 hybrid synthetic [Bitext retail examples](https://huggingface.co/datasets/bitext/Bitext-retail-ecommerce-llm-chatbot-training-dataset) mapped to four intents, and 144 original OrderDesk examples. Handoff and policy were oversampled. Training labels are noisy. Validation used 36 earlier synthetic examples. Epochs scored 28, 29 and 29, so the earliest best checkpoint was epoch two.
+
+The frozen test uses different authors from the public training sample. Candidate posts were keyword-filtered and selected and labelled by the assistant before fitting. There was no independent annotation. Greetings include replies and unsupported examples lean heavily toward air travel. Selection bias, shared phrasing, potential pretraining exposure and the small class sizes limit generalization. The fresh test is separate from the earlier synthetic experiment and scores cannot be compared across those datasets.
+
+Run the self-contained notebook on a hosted T4. It fetches the source records by ID and checks text hashes. To audit the downloaded archive run `python scripts/check_public.py /path/to/orderdesk-v3.zip`. The optional `training/v3/build.py` reconstructs the ID manifest from the original source and the fixed reviewed IDs. The archive contains the PEFT weights and predictions without raw customer posts.
