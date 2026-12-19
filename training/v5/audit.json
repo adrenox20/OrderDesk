@@ -1,0 +1,5 @@
+{
+ "relabel":{"2305013":"greeting","1956706":"handoff","2249985":"unsupported","1986614":"handoff"},
+ "exclude":["1977610","2222527","1972457","2111416","2059871","2090856","1899719"],
+ "notes":"Spot audit of prior policy and boundary cases. Corrections cover a thank-you, a denied replacement, phone troubleshooting and service refusal. Exclude ambiguous mixed goals and unclear evidence. Historical results remain unchanged."
+}

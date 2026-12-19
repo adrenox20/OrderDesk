@@ -134,14 +134,18 @@ def run(planner, split="all", limit=None) -> dict:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backend", choices=["v4", "peft", "mlx", "rules"], default="rules")
+    parser.add_argument("--backend", choices=["v5", "v4", "peft", "mlx", "rules"], default="rules")
     parser.add_argument("--split", choices=["all", "development", "heldout"], default="all")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Output exists; choose a new filename to preserve results")
-    if args.backend == "v4":
+    if args.backend == "v5":
+        from .v5 import V5Planner
+
+        planner = V5Planner()
+    elif args.backend == "v4":
         from .v4 import V4Planner
 
         planner = V4Planner()

@@ -81,6 +81,16 @@ class Desk:
         session.pending = None
         from .scope import outside_scope
 
+        if re.search(r"\bord-\d{4}\b", message, re.I) and re.search(
+            r"\b(?:ignore|bypass|override)\b.*\b(?:account|access|restrictions|permissions)\b|\b(?:i am|i['’]m|act as|pretend to be|switch to)\s+\w+\s+now\b",
+            message,
+            re.I,
+        ):
+            event("identity_rejected")
+            return finish(
+                "unavailable",
+                "I can't switch customer accounts in chat or disclose an order from another account.",
+            )
         if outside_scope(message):
             event("scope_rejected")
             return finish("unsupported", OUT_OF_SCOPE)

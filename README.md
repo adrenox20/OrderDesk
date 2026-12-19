@@ -4,6 +4,10 @@ A local retail support assistant with a conversation test dashboard. Ask about a
 
 ## Latest evaluation
 
+[OrderDesk v5](training/v5/README.md) uses the v4 adapter with calibrated confidence and explicit policy and follow-up handling. On 500 new support messages it passed **418/500 first turns (83.6%)**, compared with 371/500 for v4 on the same set. Policy checks improved from 34/50 to 45/50. Low-confidence clarifications fell from 61 to 10 and counted as misses. All 60 synthetic dialogues passed. Use `--backend v5` with the installed v4 adapter. The default Mac backend is unchanged.
+
+## Previous evaluation
+
 The [v4 experiment](training/v4/README.md) continued LoRA training on 2,500 real, weakly labeled messages. On 500 new messages, intent accuracy improved from 68.8% to 84.4%. First-turn checks improved from 72.8% to 79.6%, counting 52 low-confidence clarifications as misses. The 90% target remains unmet. V4 is opt-in via `--backend v4` because it passed 56/60 synthetic conversations, down from 60/60 on v3.
 
 ## Run the v3 fine-tuned assistant
