@@ -1,0 +1,18 @@
+track|English|Is my consignment out for delivery|Did my box leave the store
+track|Hindi|क्या मेरी चीज रास्ते में है|मेरी खेप का विवरण दो
+track|Hinglish|meri shipment abhi kidhar hai|kya mera packet nikal gaya
+return|English|Arrange to take these speakers back|I would like to give this item back
+return|Hindi|मेरी खरीदी चीज लौटा दो|इस हेडसेट की वापसी चाहिए
+return|Hinglish|ye wala product lautana tha|mere liye return khol do
+policy|English|What does your guarantee include|Is shipping time guaranteed
+policy|Hindi|गारंटी कितने समय की है|क्या पहुंचने की तारीख पक्की होती है
+policy|Hinglish|delivery date pakki hoti hai kya|warranty mein kya milega
+handoff|English|My invoice amount is wrong|Can someone from your staff call
+handoff|Hindi|किसी अधिकारी से बात करवा दो|मेरी रसीद गलत है
+handoff|Hinglish|staff se call karwa do|galat amount kata
+greeting|English|Greetings friend|Thanks for sorting it out
+greeting|Hindi|आपसे मिलकर अच्छा लगा|नमस्ते महोदय
+greeting|Hinglish|hello ji kaise hain|sukriya apka
+unsupported|English|Plan a road trip|Explain photosynthesis
+unsupported|Hindi|एक गीत लिखो|मेरी यात्रा की योजना बनाओ
+unsupported|Hinglish|movie suggest karo|chess khelte hain
