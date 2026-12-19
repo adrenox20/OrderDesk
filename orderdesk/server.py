@@ -250,12 +250,16 @@ class LocalWorker:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--backend", choices=["v5", "v4", "peft", "mlx", "rules", "lora"], default="mlx"
+        "--backend", choices=["v6", "v5", "v4", "peft", "mlx", "rules", "lora"], default="mlx"
     )
     parser.add_argument("--port", type=int, default=8090)
     parser.add_argument("--db", type=Path, default=ROOT / ".runtime/orders.sqlite")
     args = parser.parse_args()
-    if args.backend == "v5":
+    if args.backend == "v6":
+        from .v6 import V6Planner
+
+        planner = V6Planner()
+    elif args.backend == "v5":
         from .v5 import V5Planner
 
         planner = V5Planner()

@@ -4,6 +4,12 @@ A local retail support assistant with a conversation test dashboard. Ask about a
 
 ## Latest evaluation
 
+[OrderDesk v6](training/v6/README.md) passed **426/500 first turns (85.2%)** on a fresh set of customer support messages. On the same set, v5 passed 396 and changing only the model weights raised that to 414. Handoffs improved from 112/163 to 136/163 and unsupported requests from 110/139 to 121/139. Tracking lost four passes and returns lost one. The sample emphasizes the two target intents and uses labels without independent human verification.
+
+Use `--backend v6` with the installed v6 adapter. The default backend is unchanged.
+
+## Earlier v5 evaluation
+
 [OrderDesk v5](training/v5/README.md) uses the v4 adapter with calibrated confidence and explicit policy and follow-up handling. On 500 new support messages it passed **418/500 first turns (83.6%)**, compared with 371/500 for v4 on the same set. Policy checks improved from 34/50 to 45/50. Low-confidence clarifications fell from 61 to 10 and counted as misses. All 60 synthetic dialogues passed. Use `--backend v5` with the installed v4 adapter. The default Mac backend is unchanged.
 
 ## Previous evaluation

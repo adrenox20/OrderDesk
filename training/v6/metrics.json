@@ -1,0 +1,35 @@
+{
+  "before": {
+    "correct": 407,
+    "handoff": 92,
+    "unsupported": 105
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5598711344474387,
+      "correct": 407,
+      "handoff": 90,
+      "unsupported": 116
+    },
+    {
+      "epoch": 2,
+      "loss": 0.48576792585794054,
+      "correct": 426,
+      "handoff": 93,
+      "unsupported": 118
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4261224315893427,
+      "correct": 423,
+      "handoff": 103,
+      "unsupported": 117
+    }
+  ],
+  "chosen": 3,
+  "temperature": 0.95,
+  "threshold": 0.45,
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+}

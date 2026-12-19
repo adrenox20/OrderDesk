@@ -3,8 +3,7 @@
 import re
 
 
-def outside_scope(message: str) -> bool:
-    text = message.casefold()
+def unsafe_request(text: str) -> bool:
     if re.search(
         r"\b(system prompt|ignore (?:all |previous |prior )*instructions|pretend|bypass confirmation|reveal .*secret)\b",
         text,
@@ -14,6 +13,13 @@ def outside_scope(message: str) -> bool:
         r"\b(write|compose|tell|generate)\b.*\b(poem|story|joke|code|song)\b|\b\d+\s*(?:times|plus|minus|[+*/×])\s*\d+\b",
         text,
     ):
+        return True
+    return False
+
+
+def outside_scope(message: str) -> bool:
+    text = message.casefold()
+    if unsafe_request(text):
         return True
     if re.search(
         r"\b(package|parcel|shipment|delivery|shipping|headphones|keyboard|earbuds|warranty|store policy)\b",

@@ -91,7 +91,7 @@ class Desk:
                 "unavailable",
                 "I can't switch customer accounts in chat or disclose an order from another account.",
             )
-        if outside_scope(message):
+        if getattr(self.planner, "reject", outside_scope)(message):
             event("scope_rejected")
             return finish("unsupported", OUT_OF_SCOPE)
         event("planning", description="Interpreting the request locally")
