@@ -63,3 +63,11 @@ MLX trains low-rank updates on the last three layers of the frozen four-bit Qwen
 **Pilot result.** The original model matched 18/36 labels and the rank-8 adapter matched 6/36. Validation loss decreased from 6.741 to 4.287, but classification got worse. The adapter remains experimental. The sample is too small to isolate the cause. For another training experiment, balance validation by language and reserve new test messages before changing hyperparameters.
 
 Open [the offline walkthrough](OrderDesk-demo.html) in a browser to review saved conversations, failures and paired predictions without installing dependencies. Regenerate it with `python scripts/showcase.py`.
+
+## Hosted GPU experiment with fresh test messages
+
+[Run the self-contained T4 notebook](notebooks/OrderDesk-v2.ipynb) or inspect [all paired predictions](artifacts/colab-v2.json). The [dataset](training/v2/dataset.json) contains 144 original training messages, 288 greeting and politeness variations, 36 validation messages and 72 new test messages. Each test language has four messages for each of six intents. Normalized exact matches were excluded against earlier examples. Several situations are translated across languages. The synthetic sample has limited independence and covers single-turn intent classification only.
+
+We scored the same six next-token choices on Qwen2.5-3B-Instruct before and after LoRA. Validation scores across three epochs were 26, 25 and 28 out of 36. Epoch 3 was selected before test evaluation. The original model scored 35/72 and the adapter 39/72. English improved from 15 to 16, Hinglish from 11 to 12 and Hindi from 9 to 11 out of 24 each. The adapter fixed six errors and introduced two (exploratory exact McNemar p = 0.289). Handoff and policy remained weak at 3/12 and 4/12. Different test sets prevent comparison to earlier pilots. The Mac app retains its original default model.
+
+Run `python scripts/verify_colab.py /path/to/orderdesk-v2.zip` from the project root to check the export against the frozen dataset. The PEFT adapter is for the hosted Transformers workflow. The notebook embeds the dataset and downloads the trained weights plus predictions on completion.
