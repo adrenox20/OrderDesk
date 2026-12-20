@@ -140,3 +140,11 @@ def test_scope_then_human(server):
     ]:
         assert c("/api/chat", {"message": message, "request_id": key})[-1]["status"] == status
     assert not c("/api/orders")["returns"]
+
+
+def test_saved_comparison(server):
+    rows = client(server[1])("/api/benchmark")
+    total, *groups = rows
+    assert total == dict(label="all", total=500, v5=396, weights_only=414, v6=426)
+    for key in ("total", "v5", "weights_only", "v6"):
+        assert total[key] == sum(g[key] for g in groups)

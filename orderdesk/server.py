@@ -3,6 +3,7 @@
 import argparse
 import json
 import mimetypes
+import platform
 import secrets
 import threading
 import time
@@ -112,6 +113,10 @@ def handler(app: App):
                             returns=app.desk.store.returns(session.customer),
                         ),
                     )
+                if self.path == "/api/benchmark":
+                    from .benchmark import summary
+
+                    return self.json(200, summary())
                 if self.path == "/api/intent":
                     return self.json(
                         200,
@@ -233,11 +238,13 @@ def handler(app: App):
 
 
 class LocalWorker:
-    def __init__(self, adapter=False):
+    def __init__(self, adapter=False, factory=None):
         from concurrent.futures import ThreadPoolExecutor
 
         self.pool = ThreadPoolExecutor(max_workers=1)
-        self.model = self.pool.submit(MLXPlanner, adapter).result()
+        self.model = self.pool.submit(factory or (lambda: MLXPlanner(adapter))).result()
+        if hasattr(self.model, "reject"):
+            self.reject = self.model.reject
         self.name = self.model.name
 
     def plan(self, message, state):
@@ -250,12 +257,20 @@ class LocalWorker:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--backend", choices=["v6", "v5", "v4", "peft", "mlx", "rules", "lora"], default="mlx"
+        "--backend",
+        choices=["v6-mlx", "v6", "v5", "v4", "peft", "mlx", "rules", "lora"],
+        default="v6-mlx"
+        if platform.system() == "Darwin" and platform.machine() == "arm64"
+        else "v6",
     )
     parser.add_argument("--port", type=int, default=8090)
     parser.add_argument("--db", type=Path, default=ROOT / ".runtime/orders.sqlite")
     args = parser.parse_args()
-    if args.backend == "v6":
+    if args.backend == "v6-mlx":
+        from .mac_v6 import MacV6Planner
+
+        planner = LocalWorker(factory=MacV6Planner)
+    elif args.backend == "v6":
         from .v6 import V6Planner
 
         planner = V6Planner()

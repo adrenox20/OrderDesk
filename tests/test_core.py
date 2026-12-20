@@ -388,3 +388,14 @@ def test_v6_refund_process_without_a_write(store):
     assert answer["status"] == "policy_answer"
     assert answer["sources"][0]["id"] == "RET-03"
     assert not answer["pending"] and not store.returns("alice")
+
+
+def test_v6_update_lookup_respects_profile(store):
+    from orderdesk.v6 import V6Planner
+
+    desk = Desk(store, V6Planner.__new__(V6Planner))
+    assert (
+        desk.chat(Session("alice"), "Any updates on my order ORD-1043?")["status"] == "order_status"
+    )
+    assert desk.chat(Session("alice"), "Any updates on ORD-2042?")["status"] != "order_status"
+    assert desk.chat(Session("alice"), "Cancel my order ORD-1043")["status"] == "handoff"

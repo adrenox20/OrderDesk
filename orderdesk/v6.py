@@ -70,6 +70,12 @@ class V6Planner(V5Planner):
             )
         if escalation(text):
             return dict(intent="handoff", basis="escalation")
+        if re.fullmatch(
+            r"(?:what(?:['’]s| is) (?:happening|going on) with|(?:any |an )?updates? (?:on|for)) "
+            r"(?:(?:my )?order )?ord-\d{4}[?.!]*",
+            text,
+        ):
+            return dict(intent="track", query=message, basis="explicit")
         # Do not mistake software rollbacks or server errors for product returns.
         if re.search(
             r"\b(?:returning (?:an? )?(?:error|\d{3})|return to (?:ios|android|previous version)|return my (?:keys|wallet|calls?))\b",

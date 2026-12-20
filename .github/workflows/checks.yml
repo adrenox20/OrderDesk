@@ -14,3 +14,4 @@ jobs:
       - run: ruff check orderdesk tests scripts
       - run: python -m pytest -q
       - run: node --check web/app.js
+      - run: node --check web/lab.js

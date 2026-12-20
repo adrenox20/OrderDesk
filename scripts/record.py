@@ -2,6 +2,7 @@
 
 import http.cookiejar
 import json
+import os
 import urllib.request
 from pathlib import Path
 from uuid import uuid4
@@ -11,7 +12,7 @@ client = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.coo
 
 def post(path, **data):
     request = urllib.request.Request(
-        "http://127.0.0.1:8090/api/" + path,
+        f"http://127.0.0.1:{int(os.environ.get('ORDERDESK_PORT', 8090))}/api/" + path,
         data=json.dumps(data).encode(),
         headers={"Content-Type": "application/json"},
     )
@@ -46,4 +47,5 @@ for q in [
         )
     )
 Path("artifacts/demo.json").write_text(json.dumps(rows, indent=2) + "\n")
-print("Smoke checks", post("smoke")["scenarios"])
+smoke = post("smoke")
+print("Smoke checks", smoke["passed"], "/", smoke["scenarios"])

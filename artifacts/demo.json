@@ -2,7 +2,7 @@
   {
     "input": "Track ORD-1042",
     "answer": "ORD-1042: delivered. Delivered on 2026-12-03.\nItems: Studio headphones, Compact keyboard.",
-    "backend": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "backend": "Qwen 3B + LoRA v6 (MLX 4-bit)",
     "status": "order_status",
     "trace": [
       {
@@ -14,7 +14,8 @@
         "intent": "track",
         "order_id": null,
         "item": null,
-        "query": "Track ORD-1042"
+        "query": "Track ORD-1042",
+        "basis": "explicit"
       },
       {
         "stage": "order_lookup",
@@ -30,7 +31,7 @@
   {
     "input": "Can I return the headphones from it?",
     "answer": "Studio headphones on ORD-1042 is eligible under the demo policy. Confirm below to create a return request for specialist review. This does not issue a refund or book a pickup.",
-    "backend": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "backend": "Qwen 3B + LoRA v6 (MLX 4-bit)",
     "status": "awaiting_confirmation",
     "trace": [
       {
@@ -42,7 +43,8 @@
         "intent": "return",
         "order_id": null,
         "item": "headphones",
-        "query": "Can I return the headphones from it?"
+        "query": "Can I return the headphones from it?",
+        "basis": "explicit"
       },
       {
         "stage": "eligibility_check",
@@ -53,8 +55,8 @@
   },
   {
     "input": "Confirm the displayed synthetic return",
-    "answer": "Return request RET-F71DEAF913 was created for Studio headphones on ORD-1042. It awaits specialist review. No refund was issued or pickup booked.",
-    "backend": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "answer": "Return request RET-07F6B32461 was created for Studio headphones on ORD-1042. It awaits specialist review. No refund was issued or pickup booked.",
+    "backend": "Qwen 3B + LoRA v6 (MLX 4-bit)",
     "status": "return_created",
     "trace": [
       {
@@ -66,7 +68,7 @@
   {
     "input": "What does the warranty cover?",
     "answer": "Here's what the policy says:\n\nElectronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
-    "backend": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "backend": "Qwen 3B + LoRA v6 (MLX 4-bit)",
     "status": "policy_answer",
     "trace": [
       {
@@ -78,7 +80,8 @@
         "intent": "policy",
         "order_id": null,
         "item": null,
-        "query": "What does the warranty cover?"
+        "query": "warranty What does the warranty cover?",
+        "basis": "explicit"
       },
       {
         "stage": "retrieval",
@@ -101,7 +104,7 @@
   {
     "input": "Track ORD-2042",
     "answer": "I can't find that order in this demo customer's account. Check the number or ask a specialist.",
-    "backend": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "backend": "Qwen 3B + LoRA v6 (MLX 4-bit)",
     "status": "unavailable",
     "trace": [
       {
@@ -113,7 +116,8 @@
         "intent": "track",
         "order_id": null,
         "item": null,
-        "query": "Track ORD-2042"
+        "query": "Track ORD-2042",
+        "basis": "explicit"
       },
       {
         "stage": "order_lookup",

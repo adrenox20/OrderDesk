@@ -135,7 +135,7 @@ def run(planner, split="all", limit=None) -> dict:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--backend", choices=["v6", "v5", "v4", "peft", "mlx", "rules"], default="rules"
+        "--backend", choices=["v6-mlx", "v6", "v5", "v4", "peft", "mlx", "rules"], default="rules"
     )
     parser.add_argument("--split", choices=["all", "development", "heldout"], default="all")
     parser.add_argument("--limit", type=int)
@@ -143,7 +143,11 @@ def main():
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Output exists; choose a new filename to preserve results")
-    if args.backend == "v6":
+    if args.backend == "v6-mlx":
+        from .mac_v6 import MacV6Planner
+
+        planner = MacV6Planner()
+    elif args.backend == "v6":
         from .v6 import V6Planner
 
         planner = V6Planner()

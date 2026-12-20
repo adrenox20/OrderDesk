@@ -2,15 +2,38 @@
 
 A local retail support assistant with a conversation test dashboard. Ask about a shipment, follow up about a specific item, then inspect the database lookup, policy evidence and proposed action. All customers, orders and policies are fictional. The demo uses 11 December 2026 as its business date.
 
+## Start here
+
+Open [the recorded v6 demo](OrderDesk-demo.html) for a no-install walkthrough of a return, account isolation, escalation and the benchmark. For live chat, use the private OrderDesk-v6-adapter.zip export. The repository excludes weights and the private training notebook.
+
+### Apple Silicon
+
+With Python 3.12 and the archive next to the repository, run
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt -r requirements-dev.txt
+python scripts/check_v6.py ../OrderDesk-v6-adapter.zip --install
+python scripts/download.py
+python -m orderdesk.server
+```
+
+Open [OrderDesk](http://127.0.0.1:8090) and choose **Demo guide → Start live walkthrough**. The local server uses v6 on a 4-bit MLX base by default on Apple Silicon. The first model download is about 1.74 GB. To repeat the walkthrough after confirming a return, start with a fresh database path using `--db`.
+
+On other systems use `requirements-peft.txt` in place of the Mac dependencies, install the same export and skip scripts/download.py. The default there is v6 with PEFT, which downloads the full base on first use. CPU mode requires substantial memory. Use `--backend rules` for a no-weights demonstration or `--backend v5` with the previous v4 adapter.
+
 ## Latest evaluation
 
 [OrderDesk v6](training/v6/README.md) passed **426/500 first turns (85.2%)** on a fresh set of customer support messages. On the same set, v5 passed 396 and changing only the model weights raised that to 414. Handoffs improved from 112/163 to 136/163 and unsupported requests from 110/139 to 121/139. Tracking lost four passes and returns lost one. The sample emphasizes the two target intents and uses labels without independent human verification.
 
-Use `--backend v6` with the installed v6 adapter. The default backend is unchanged.
+The Colab comparison predates the refund and tracking fixes. On the Mac, a vague status question went to a specialist in the [first run](artifacts/eval-mac-v6.json). After adding an order-specific tracking rule, the [recheck](artifacts/eval-mac-v6-final.json) passed 60/60 scenarios and 67/67 turns. These are regression checks. The Mac build has no separate 500-message score.
+
+## Experiment history
 
 ## Earlier v5 evaluation
 
-[OrderDesk v5](training/v5/README.md) uses the v4 adapter with calibrated confidence and explicit policy and follow-up handling. On 500 new support messages it passed **418/500 first turns (83.6%)**, compared with 371/500 for v4 on the same set. Policy checks improved from 34/50 to 45/50. Low-confidence clarifications fell from 61 to 10 and counted as misses. All 60 synthetic dialogues passed. Use `--backend v5` with the installed v4 adapter. The default Mac backend is unchanged.
+[OrderDesk v5](training/v5/README.md) uses the v4 adapter with calibrated confidence and explicit policy and follow-up handling. On 500 new support messages it passed **418/500 first turns (83.6%)**, compared with 371/500 for v4 on the same set. Policy checks improved from 34/50 to 45/50. Low-confidence clarifications fell from 61 to 10 and counted as misses. All 60 synthetic dialogues passed. Use `--backend v5` with the installed v4 adapter.
 
 ## Previous evaluation
 
@@ -30,25 +53,11 @@ The installer checks the archive hash before extracting the two adapter files. T
 
 To rebuild the private notebook, run `python scripts/build_integration.py` with the original archive above and the 56 cleaned messages keyed by tweet ID in `.runtime/test.json`. Keep the generated notebook private because it bundles both inputs. The replay checks the message hashes and exports only predictions by ID and synthetic dialogues.
 
-## Run on Apple Silicon
-
-Use Python 3.12. The initial download needs internet access and about 1.74 GB for the model. No paid API or API key is required.
-
-```sh
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt -r requirements-dev.txt
-python scripts/download.py
-python -m orderdesk.server
-```
-
-Open http://127.0.0.1:8090 and choose **Demo guide → Start live walkthrough**. The first two turns run against the current backend. Review the headphones on ORD-1042 before confirming. Try “What does the warranty cover?” and “Track ORD-2042” as Alice. The saved transcript includes the synthetic confirmation and account boundary. Requests persist in SQLite across new chats. Use `--db .runtime/another.sqlite` for a new database.
-
 For a lightweight walkthrough on other platforms run `python -m orderdesk.server --backend rules` with Python 3.12. This mode has no LLM. The [quantized checkpoint](https://huggingface.co/mlx-community/Qwen2.5-3B-Instruct-4bit) is subject to the [Qwen research licence](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE) for non-commercial research and evaluation. Weights are downloaded separately.
 
 ## How the conversation works
 
-The MLX planner sees recent turns. The PEFT planner scores six intent choices from the latest message and uses application state for follow-ups. Explicit patterns handle common requests and extract identifiers. SQLite queries are scoped to the selected synthetic profile. BM25 ranks versioned policy passages and topic rules select a passage to quote verbatim. Replies use templates and retrieved text. The browser streams workflow events followed by the answer.
+The original MLX planner sees recent turns. The v6 planner on both platforms scores six intent choices from the latest message and uses application state for follow-ups. Explicit patterns handle common requests and extract identifiers. SQLite queries are scoped to the selected synthetic profile. BM25 ranks versioned policy passages and topic rules select a passage to quote verbatim. Replies use templates and retrieved text. The browser streams workflow events followed by the answer.
 
 A pending return expires after five minutes. Confirmation rechecks eligibility and a unique database constraint prevents duplicate requests. A typed “yes” alone cannot write. Profile selection is for demonstration only. The localhost service has no production authentication, external helpdesk, payments or real pickup integration.
 
@@ -58,7 +67,7 @@ A pending return expires after five minutes. Confirmation rechecks eligibility a
 python -m pytest -q
 ruff check orderdesk tests scripts
 python -m orderdesk.evaluation --backend rules --output artifacts/eval-local-rules.json
-python -m orderdesk.evaluation --backend mlx --output artifacts/eval-local-model.json
+python -m orderdesk.evaluation --backend v6-mlx --output artifacts/eval-local-model.json
 ```
 
 Choose a fresh output name for each run. Refresh **Evaluation lab** to see the saved reports. Filter by split or failure, then expand a scenario to inspect expected outcomes, answers and traces. The live five-case check uses temporary databases. Run `python scripts/record.py` with the server running to refresh the transcript. This explicitly confirms one synthetic return for Alice.
@@ -86,11 +95,11 @@ python -m orderdesk.server --backend lora
 
 Training uses 42 synthetic messages, with six separate validation messages in Hindi. Each of the six intent groups contributes seven training messages and one validation message. The validation split is linguistically skewed. The 36 test messages are separate from both. All examples are author-created and can share vocabulary. No external annotators or customer transcripts were involved.
 
-MLX trains low-rank updates on the last three layers of the frozen four-bit Qwen checkpoint. Prompt masking limits the loss to the answer. Training uses 42 updates, batch size one, seed 17 and learning rate 0.0002. Weights remain in .runtime/adapter locally. Repeating the commands replaces the local adapter and comparison files. The default server uses the base checkpoint. Use Evaluation lab to inspect original predictions next to adapted ones, including invalid labels. These classification scores measure a different task from the 60-dialogue application suite.
+MLX trains low-rank updates on the last three layers of the frozen four-bit Qwen checkpoint. Prompt masking limits the loss to the answer. Training uses 42 updates, batch size one, seed 17 and learning rate 0.0002. Weights remain in .runtime/adapter locally. Repeating the commands replaces the local adapter and comparison files. Use `--backend mlx` for the original checkpoint. Use Evaluation lab to inspect original predictions next to adapted ones, including invalid labels. These classification scores measure a different task from the 60-dialogue application suite.
 
 **Pilot result.** The original model matched 18/36 labels and the rank-8 adapter matched 6/36. Validation loss decreased from 6.741 to 4.287, but classification got worse. The adapter remains experimental. The sample is too small to isolate the cause. For another training experiment, balance validation by language and reserve new test messages before changing hyperparameters.
 
-Open [the offline walkthrough](OrderDesk-demo.html) in a browser to review saved conversations, failures and paired predictions without installing dependencies. Regenerate it with `python scripts/showcase.py`.
+Open [the offline walkthrough](OrderDesk-demo.html) in a browser to review saved conversations, failures and paired predictions without installing dependencies. Regenerate it with `python -m scripts.showcase`.
 
 ## Hosted GPU experiment with fresh test messages
 
