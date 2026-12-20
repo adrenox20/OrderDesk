@@ -1,0 +1,2 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+OrderDesk v6 is a modified model for noncommercial evaluation. The LoRA adapter was fine-tuned on Qwen2.5-3B-Instruct. The base was quantized by mlx-community.

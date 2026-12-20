@@ -15,3 +15,9 @@ jobs:
       - run: python -m pytest -q
       - run: node --check web/app.js
       - run: node --check web/lab.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check site/worker/desk.js
+      - run: node --check site/public/app.js
+      - run: node site/scripts/test-adapter.mjs

@@ -26,11 +26,13 @@ On a free Colab T4, we continued the v4 Qwen2.5-3B-Instruct rank-8 LoRA used by 
 
 [Per-message results](results.json) preserve the first run. The [original synthetic run](../../artifacts/eval-v6.json) passed 59/60 scenarios. A question about automatic refunds triggered clarification. After adding an explicit refund policy route, the [recheck](../../artifacts/eval-v6-regression.json) passed 60/60 scenarios and 67/67 turns. The fresh score predates this change. The original run also passed 68 automated tests and six HTTP checks with the adapter.
 
-From the repository root with PEFT dependencies and the private export available, run
+Install the public release from the repository root with the PEFT dependencies installed.
 
 ```sh
-python scripts/check_v6.py ../OrderDesk-v6-adapter.zip --install
+python scripts/install_v6.py
 python -m orderdesk.server --backend v6
 ```
 
-The archive includes the original regression report. The completed private notebook preserves the pre-fix source and applies the correction in the last cell. Rebuilding with scripts/build_v6.py requires the earlier local training inputs and uses current source. Keep the notebook private because it embeds model data and sample posts.
+Use `--from-hub` on the installer to fetch the pinned Hugging Face files. Both paths check the same weight and configuration hashes. Run `python -m pytest tests/test_release.py` with the development dependencies to verify the saved results offline.
+
+The original Colab notebook and intermediate exports are private. The training builder in scripts/build_v6.py depends on earlier local inputs. The public files support inference and auditing the saved predictions, but reproducing training from scratch requires those inputs.

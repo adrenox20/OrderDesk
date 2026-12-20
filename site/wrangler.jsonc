@@ -1,0 +1,13 @@
+{
+  "name": "orderdesk",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-04-01",
+  "assets": { "directory": "./public" },
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "orderdesk",
+    "database_id": "00000000-0000-4000-8000-000000000000",
+    "migrations_dir": "migrations"
+  }]
+}

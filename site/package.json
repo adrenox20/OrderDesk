@@ -1,0 +1,12 @@
+{
+  "name": "orderdesk-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "dev": "wrangler dev --local --port 8797",
+    "test": "node scripts/test-adapter.mjs",
+    "test:live": "node scripts/verify-desk.mjs"
+  },
+  "devDependencies": {"wrangler": "4.92.0", "prettier": "3.6.2"}
+}
