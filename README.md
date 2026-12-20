@@ -23,6 +23,8 @@ The demo starts in rules mode. Choose **Load v6** on a desktop to run the classi
 
 **Web regression result.** The lightweight web app passed 70/100 scripted dialogues before the policy fix and 100/100 afterward. Three corrected templates account for all 30 gains across repeated orders and phrasings. Independent human review is pending. [Method, limitations and raw results](docs/validation.md)
 
+**Browser performance.** In one Apple M3 browser run, median warm inference was 5.62 seconds and p95 was 15.88 seconds across 12 samples. Chat now skips predictions for unconditional server routes. The same two-part refund question took 33.82 seconds before and 0.70 seconds afterward, one observation each. [Raw samples and control question](docs/validation.md#recorded-browser-run)
+
 ## What changed in v6?
 
 On the same 500 English customer messages, the full assistant went from **396 to 426 passing first turns**. Replaying the new predictions through the previous routing logic separates the contribution of the weights from the routing changes.

@@ -69,3 +69,7 @@ On an Apple M3 in the ChatGPT in-app browser, the deployed Qwen 2.5 3B 4-bit bas
 Median by nearest rank was **5,623 ms**, p95 **15,883 ms**. This small run had a long tail. It cannot predict another device's performance. The benchmark deliberately forces inference for each sample even if normal chat would bypass it.
 
 For the longer earbuds and refund question, the original trace reported a return prediction, explicit server routing, 32,990 ms of inference and 33,816 ms total. The server ignored that prediction. The updated client obtains the unconditional routing pattern from the health endpoint and skips the classifier only when that pattern matches. The server still checks the message, profile and permissions itself. If the pattern is absent, the client uses its normal path.
+
+After deployment, I repeated the exact same question on the public site with v6 loaded. The client reported `skipped_explicit: true`, no inference time, and **700 ms total**. Both versions returned the same RET-02 and RET-03 quotes and timing disclaimer. This was **one observation per version**, with no control over network variability or competing work. It demonstrates removal of unnecessary inference for that question. It does not establish a typical speedup.
+
+As a control, “Where is my parcel?” still used the browser v6 route. The model predicted tracking and the assistant requested an order number. The trace reported 6,140 ms of inference and 6,787 ms total. Visitors can keep lightweight mode enabled on slower devices.
