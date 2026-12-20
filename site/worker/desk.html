@@ -5,15 +5,14 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>OrderDesk · Retail support</title>
     <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/depth.css" />
   </head>
   <body>
     <div class="shell">
       <aside class="rail">
         <a class="brand" href="/" aria-label="OrderDesk home"
-          ><span class="logo">o<span>↗</span></span
-          ><span>OrderDesk<small>CONVERSATIONAL SUPPORT</small></span></a
+          ><img src="/favicon.svg" alt="" width="40" height="40" />OrderDesk</a
         >
-        <div class="rail-label">WORKSPACE</div>
         <nav>
           <button class="nav active" data-view="desk">
             <span>◫</span> Support desk</button
@@ -23,42 +22,33 @@
             <span>▷</span> Demo guide
           </button>
         </nav>
-        <div class="rail-note">
-          <span class="eyebrow">DESIGNED TO BE CHECKED</span>
-          <p>
-            Every order fact has a tool.<br />Every policy answer has a
-            source.<br />Every write needs confirmation.
-          </p>
-        </div>
-        <div class="rail-bottom">
-          <span class="dot"></span> Cloudflare D1<small
-            >No API key · synthetic data</small
-          >
-        </div>
+        <a
+          class="repo"
+          href="https://github.com/adrenox20/OrderDesk"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        >
       </aside>
       <div class="workspace">
         <header>
           <div>
             <span class="breadcrumb"
-              >ORDERDESK / <span id="view-label">SUPPORT DESK</span></span
+              ><span id="view-label">SUPPORT DESK</span></span
             >
             <h1 id="heading">Order support</h1>
           </div>
           <div class="connection" id="connection">Connecting…</div>
         </header>
         <div class="notice">
-          <span>DEMO ENVIRONMENT</span>
-          <p>
-            Fictional orders and policies. Fixed business date:
-            <strong>11 Dec 2026</strong>. No real refunds, pickups or customer
-            accounts.
-          </p>
+          <span>Demo</span>
+          <p>Synthetic orders · 11 Dec 2026</p>
         </div>
         <main id="desk" class="view">
           <div class="desk-grid">
             <section class="panel customer-panel">
               <div class="panel-heading">
-                <h2>Customer context</h2>
+                <h2>Customer</h2>
                 <span class="tag">D1</span>
               </div>
               <label for="profile">Demo profile</label
@@ -66,10 +56,7 @@
                 <option value="alice">Alice · demo customer</option>
                 <option value="bob">Bob · demo customer</option>
               </select>
-              <p class="muted small">
-                Switching profiles starts a new conversation. This is a demo
-                selector, not authentication.
-              </p>
+              <p class="muted small">Switching profiles starts a new chat.</p>
               <div class="section-title">
                 AVAILABLE ORDERS <span id="order-count"></span>
               </div>
@@ -83,49 +70,69 @@
                   <h2>Conversation</h2>
                   <p id="backend" class="small muted">Loading backend…</p>
                 </div>
-                <button class="quiet" id="reset">New chat</button>
+                <button class="quiet" id="reset">+ New chat</button>
               </div>
               <div class="model-choice">
                 <div>
                   <strong>Qwen 3B · v6</strong>
                   <span id="model-status" role="status">Lightweight mode</span>
                 </div>
-                <button class="quiet" id="load-model">Load v6</button>
-                <small
-                  ><b>Run in this browser</b> · Load v6 downloads the 4-bit Qwen
-                  base and the adapter (about 1.74 GB). Lightweight chat works
-                  immediately. Use fictional data only.</small
-                >
-                <small
-                  ><a href="/v6/OrderDesk-v6.zip" download="OrderDesk-v6.zip"
-                    ><strong>Download v6 adapter (.zip)</strong></a
+                <button class="quiet" id="load-model">Load v6 · 1.74 GB</button>
+                <details>
+                  <summary>Model details &amp; downloads</summary>
+                  <small
+                    ><b>Run in this browser</b> · Load v6 downloads the 4-bit
+                    Qwen base and the adapter (about 1.74 GB). Lightweight chat
+                    works immediately. Use fictional data only.</small
                   >
-                  · Includes weights, config, results and Python example. Base
-                  model separate.</small
-                >
-                <small
-                  ><a
-                    href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA"
-                    target="_blank"
-                    rel="noopener"
-                    >Hugging Face model card</a
+                  <small
+                    ><a href="/v6/OrderDesk-v6.zip" download="OrderDesk-v6.zip"
+                      ><strong>Download v6 adapter (.zip)</strong></a
+                    >
+                    · Includes weights, config, results and Python example. Base
+                    model separate.</small
                   >
-                  ·
-                  <a
-                    href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA/resolve/9a2eccd5502d2a484ea317d15da16f4f7aa45101/adapter_model.safetensors?download=true"
-                    >Weights only (1.64 MB)</a
-                  ></small
-                >
-                <small
-                  >Modified Qwen model for noncommercial evaluation ·
-                  <a href="/Qwen-LICENSE.txt" target="_blank" rel="noopener"
-                    >License</a
+                  <small
+                    ><a
+                      href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA"
+                      target="_blank"
+                      rel="noopener"
+                      >Hugging Face model card</a
+                    >
+                    ·
+                    <a
+                      href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA/resolve/9a2eccd5502d2a484ea317d15da16f4f7aa45101/adapter_model.safetensors?download=true"
+                      >Weights only (1.64 MB)</a
+                    ></small
                   >
-                  ·
-                  <a href="/v6/Notice.txt" target="_blank" rel="noopener"
-                    >Notice</a
-                  ></small
-                >
+                  <small
+                    >Modified Qwen model for noncommercial evaluation ·
+                    <a href="/Qwen-LICENSE.txt" target="_blank" rel="noopener"
+                      >License</a
+                    >
+                    ·
+                    <a href="/v6/Notice.txt" target="_blank" rel="noopener"
+                      >Notice</a
+                    ></small
+                  >
+                </details>
+              </div>
+              <div class="welcome">
+                <div class="scene" aria-hidden="true">
+                  <div class="orbit"></div>
+                  <div class="shadow"></div>
+                  <div class="cube">
+                    <i class="top"></i><i class="side"></i
+                    ><i class="front"><b></b></i>
+                  </div>
+                  <div class="tick">✓</div>
+                  <div class="dots">•••</div>
+                </div>
+                <h2>How can I help?</h2>
+                <p>
+                  Pick an order or ask about delivery, returns or store
+                  policies.
+                </p>
               </div>
               <div id="messages" class="messages" aria-live="polite"></div>
               <div id="progress" class="progress" role="status"></div>
@@ -154,18 +161,16 @@
                 </button>
               </form>
               <p class="composer-note">
-                Enter to send · Shift+Enter for a new line · hosted demo ·
-                fictional orders only
+                Enter to send · Shift+Enter for a new line
               </p>
             </section>
             <section class="panel trace-panel">
               <div class="panel-heading">
-                <h2>Behind the answer</h2>
+                <h2>Activity</h2>
                 <span class="tag">LIVE</span>
               </div>
               <p class="muted small">
-                Actual workflow events, sources and timings. No hidden model
-                reasoning is displayed.
+                Follow each lookup, policy check and response time.
               </p>
               <div id="trace" class="trace">
                 <div class="empty-state">

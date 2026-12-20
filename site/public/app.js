@@ -80,14 +80,10 @@ async function orders() {
   $("order-count").textContent = d.orders.length;
   for (const o of d.orders) {
     const n = add($("orders"), "button", "", "order");
+    n.dataset.state = o.status;
     add(n, "strong", o.id);
-    add(
-      n,
-      "span",
-      o.status.replaceAll("_", " ") +
-        " · " +
-        o.items.map((i) => i.id).join(", "),
-    );
+    add(n, "span", o.items.map((i) => i.name || i.id).join(", "));
+    add(n, "em", o.status.replaceAll("_", " "));
     n.onclick = () => send("Where is " + o.id + "?");
   }
   $("returns").textContent =
@@ -100,9 +96,6 @@ async function reset() {
   $("messages").replaceChildren();
   $("trace").replaceChildren();
   $("sources").replaceChildren();
-  bubble(
-    "How can I help? Select an order to check delivery, ask about a policy, or tell me which item you want to return.",
-  );
   await orders();
 }
 function display(r) {
