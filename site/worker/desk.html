@@ -15,11 +15,50 @@
         >
         <nav>
           <button class="nav active" data-view="desk">
-            <span>◫</span> Support desk</button
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.8"
+              fill="none"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3 4h18v13H9l-6 4Zm5 5h8m-8 4h5" />
+            </svg>
+            Support desk</button
           ><button class="nav" data-view="eval">
-            <span>▥</span> Evaluation lab</button
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.8"
+              fill="none"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M4 20h16M6 15V9m6 6V4m6 11v-4" />
+            </svg>
+            Evaluation lab</button
           ><button class="nav" data-view="guide">
-            <span>▷</span> Demo guide
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.8"
+              fill="none"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM10 8l6 4-6 4Z" />
+            </svg>
+            Demo guide
           </button>
         </nav>
         <a
@@ -27,7 +66,20 @@
           href="https://github.com/adrenox20/OrderDesk"
           target="_blank"
           rel="noopener"
-          >GitHub</a
+          ><svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.8"
+            fill="none"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3l-4 18" />
+          </svg>
+          GitHub</a
         >
       </aside>
       <div class="workspace">
@@ -40,111 +92,89 @@
           </div>
           <div class="connection" id="connection">Connecting…</div>
         </header>
-        <div class="notice">
-          <span>Demo</span>
-          <p>Synthetic orders · 11 Dec 2026</p>
-        </div>
+        <div class="notice"><p>Demo orders · 11 Dec 2026</p></div>
         <main id="desk" class="view">
           <div class="desk-grid">
             <section class="panel customer-panel">
               <div class="panel-heading">
                 <h2>Customer</h2>
-                <span class="tag">D1</span>
+                <span class="tag">Demo</span>
               </div>
               <label for="profile">Demo profile</label
-              ><select id="profile">
+              ><select id="profile" aria-label="Demo customer profile">
                 <option value="alice">Alice · demo customer</option>
                 <option value="bob">Bob · demo customer</option>
               </select>
-              <p class="muted small">Switching profiles starts a new chat.</p>
+              <p class="muted small">Changing profiles resets chat.</p>
               <div class="section-title">
-                AVAILABLE ORDERS <span id="order-count"></span>
+                Orders <span id="order-count"></span>
               </div>
               <div id="orders"></div>
-              <div class="section-title">RETURN REQUESTS</div>
+              <div class="section-title">Returns</div>
               <div id="returns" class="small muted">No requests created.</div>
             </section>
             <section class="panel chat-panel">
               <div class="panel-heading">
                 <div>
-                  <h2>Conversation</h2>
+                  <h2>Support chat</h2>
                   <p id="backend" class="small muted">Loading backend…</p>
                 </div>
                 <button class="quiet" id="reset">+ New chat</button>
               </div>
-              <div class="model-choice">
-                <div>
-                  <strong>Qwen 3B · v6</strong>
-                  <span id="model-status" role="status">Lightweight mode</span>
-                </div>
-                <button class="quiet" id="load-model">Load v6 · 1.74 GB</button>
-                <details>
-                  <summary>Model details &amp; downloads</summary>
-                  <small
-                    ><b>Run in this browser</b> · Load v6 downloads the 4-bit
-                    Qwen base and the adapter (about 1.74 GB). Lightweight chat
-                    works immediately. Use fictional data only.</small
-                  >
-                  <small
-                    ><a href="/v6/OrderDesk-v6.zip" download="OrderDesk-v6.zip"
-                      ><strong>Download v6 adapter (.zip)</strong></a
-                    >
-                    · Includes weights, config, results and Python example. Base
-                    model separate.</small
-                  >
-                  <small
-                    ><a
-                      href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA"
-                      target="_blank"
-                      rel="noopener"
-                      >Hugging Face model card</a
-                    >
-                    ·
-                    <a
-                      href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA/resolve/9a2eccd5502d2a484ea317d15da16f4f7aa45101/adapter_model.safetensors?download=true"
-                      >Weights only (1.64 MB)</a
-                    ></small
-                  >
-                  <small
-                    >Modified Qwen model for noncommercial evaluation ·
-                    <a href="/Qwen-LICENSE.txt" target="_blank" rel="noopener"
-                      >License</a
-                    >
-                    ·
-                    <a href="/v6/Notice.txt" target="_blank" rel="noopener"
-                      >Notice</a
-                    ></small
-                  >
-                </details>
-              </div>
               <div class="welcome">
-                <div class="scene" aria-hidden="true">
-                  <div class="orbit"></div>
-                  <div class="shadow"></div>
-                  <div class="cube">
-                    <i class="top"></i><i class="side"></i
-                    ><i class="front"><b></b></i>
-                  </div>
-                  <div class="tick">✓</div>
-                  <div class="dots">•••</div>
-                </div>
-                <h2>How can I help?</h2>
-                <p>
-                  Pick an order or ask about delivery, returns or store
-                  policies.
-                </p>
+                <img class="courier" alt="" src="/courier.svg" />
+                <h2>How can I <i>help?</i></h2>
+                <p>Track a package, check a policy or start a return.</p>
               </div>
               <div id="messages" class="messages" aria-live="polite"></div>
               <div id="progress" class="progress" role="status"></div>
               <div class="suggestions">
                 <button data-prompt="Where is order ORD-1043?">
-                  Track an order</button
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    fill="none"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2 6h12v11H8m-4 0H2V6m12 4h4l4 4v3h-2m-4 0h-2M8 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0"
+                    /></svg
+                  >Track an order</button
                 ><button data-prompt="What does the warranty cover?">
-                  Ask about policy</button
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    fill="none"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 3h10l4 4v14H5Zm4 9h6m-6 4h5M14 3v5h5" /></svg
+                  >Check a policy</button
                 ><button
                   data-prompt="Can I return the headphones from ORD-1042?"
                 >
-                  Prepare a return
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    fill="none"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 4 4 9l5 5M4 9h10a5 5 0 0 1 0 10H9" /></svg
+                  >Start a return
                 </button>
               </div>
               <form id="chat-form">
@@ -153,7 +183,7 @@
                   id="message"
                   rows="2"
                   maxlength="1200"
-                  placeholder="Ask a question about an order or policy…"
+                  placeholder="Write a message…"
                   required
                 ></textarea
                 ><button class="send" id="send" aria-label="Send message">
@@ -164,24 +194,97 @@
                 Enter to send · Shift+Enter for a new line
               </p>
             </section>
-            <section class="panel trace-panel">
-              <div class="panel-heading">
-                <h2>Activity</h2>
-                <span class="tag">LIVE</span>
-              </div>
-              <p class="muted small">
-                Follow each lookup, policy check and response time.
-              </p>
-              <div id="trace" class="trace">
-                <div class="empty-state">
-                  Send a message to inspect the workflow.
+            <div class="side-stack">
+              <section class="panel model-panel">
+                <div class="panel-heading">
+                  <h2>Model</h2>
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    fill="none"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 5H19V19H5ZM9 9H15V15H9ZM9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22"
+                    />
+                  </svg>
                 </div>
-              </div>
-              <div class="section-title">POLICY SOURCES</div>
-              <div id="sources">
-                <p class="muted small">Citations will appear here.</p>
-              </div>
-            </section>
+                <div class="model-choice">
+                  <div>
+                    <strong>Qwen 2.5 · 3B · v6</strong>
+                    <span id="model-status" role="status"
+                      >Lightweight mode</span
+                    >
+                  </div>
+                  <button class="quiet" id="load-model">
+                    Load v6 · 1.74 GB
+                  </button>
+                  <details>
+                    <summary>Model details &amp; downloads</summary>
+                    <small
+                      ><b>Run in this browser</b> · Load v6 downloads the 4-bit
+                      Qwen base and the adapter (about 1.74 GB). Lightweight
+                      chat works immediately. Use fictional data only.</small
+                    >
+                    <small
+                      ><a
+                        href="/v6/OrderDesk-v6.zip"
+                        download="OrderDesk-v6.zip"
+                        ><strong>Download v6 adapter (.zip)</strong></a
+                      >
+                      · Includes weights, config, results and Python example.
+                      Base model separate.</small
+                    >
+                    <small
+                      ><a
+                        href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA"
+                        target="_blank"
+                        rel="noopener"
+                        >Hugging Face model card</a
+                      >
+                      ·
+                      <a
+                        href="https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA/resolve/9a2eccd5502d2a484ea317d15da16f4f7aa45101/adapter_model.safetensors?download=true"
+                        >Weights only (1.64 MB)</a
+                      ></small
+                    >
+                    <small
+                      >Modified Qwen model for noncommercial evaluation ·
+                      <a href="/Qwen-LICENSE.txt" target="_blank" rel="noopener"
+                        >License</a
+                      >
+                      ·
+                      <a href="/v6/Notice.txt" target="_blank" rel="noopener"
+                        >Notice</a
+                      ></small
+                    >
+                  </details>
+                </div>
+              </section>
+              <section class="panel trace-panel">
+                <div class="panel-heading">
+                  <h2>Activity</h2>
+                  <span class="tag">Live</span>
+                </div>
+                <p class="muted small">
+                  See what the assistant checked and how long it took.
+                </p>
+                <div id="trace" class="trace">
+                  <div class="empty-state">
+                    Send a message to inspect the workflow.
+                  </div>
+                </div>
+                <div class="section-title">Policy sources</div>
+                <div id="sources">
+                  <p class="muted small">Citations will appear here.</p>
+                </div>
+              </section>
+            </div>
           </div>
         </main>
         <main id="eval" class="view hidden">
@@ -311,7 +414,7 @@
           </div>
         </main>
         <footer>
-          <span>OrderDesk · D1 / intent matching / policy retrieval</span
+          <span>OrderDesk · Synthetic orders only</span
           ><span
             >Model interpretations can be wrong. Check sources and proposed
             actions.</span

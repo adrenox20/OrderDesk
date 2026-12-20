@@ -81,6 +81,7 @@ async function orders() {
   for (const o of d.orders) {
     const n = add($("orders"), "button", "", "order");
     n.dataset.state = o.status;
+    n.dataset.product = o.items[0]?.id;
     add(n, "strong", o.id);
     add(n, "span", o.items.map((i) => i.name || i.id).join(", "));
     add(n, "em", o.status.replaceAll("_", " "));
@@ -297,7 +298,8 @@ $("run-smoke").onclick = () =>
   });
 guarded(async () => {
   const h = await api("health");
-  $("backend").textContent = h.backend;
+  $("backend").textContent = "Ask about your demo orders";
+  $("backend").title = h.backend;
   $("connection").textContent = "Cloudflare D1 · online";
   await reset();
   const demo = await api("demo");
