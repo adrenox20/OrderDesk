@@ -19,3 +19,7 @@ node scripts/test-adapter.mjs --live
 ```
 
 The last command checks the public Hugging Face download. The HTTP tests simulate browser intent predictions and exercise order access, confirmation and replay. To try actual inference, choose **Load v6** in a desktop browser. See the [browser runtime notes](inference/README.md) for memory and cache behavior.
+
+## Conversation and voice tests
+
+With the local preview running, use `node scripts/dialogues.mjs --check` to compare the current Worker to all 100 recorded dialogues. Run `node scripts/test-voice.mjs` to check simulated dictation without granting microphone access. See the [validation guide](../docs/validation.md) for review instructions, benchmark details and known gaps.

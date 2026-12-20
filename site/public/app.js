@@ -1,5 +1,6 @@
 "use strict";
 let sessionId = "";
+let alwaysExplicit;
 let visitor = crypto.randomUUID();
 try {
   visitor = localStorage.getItem("orderdesk-visitor") || visitor;
@@ -92,6 +93,8 @@ async function orders() {
     "No requests created.";
 }
 async function reset() {
+  window.stopDictation?.();
+  $("message").value = "";
   sessionId = (await api("session", { visitor, customer: $("profile").value }))
     .session;
   $("messages").replaceChildren();
@@ -143,13 +146,25 @@ async function turn(message) {
   $("trace").replaceChildren();
   $("message").value = "";
   bubble(message, "user");
-  const prediction = await predictIntent(message);
+  const started = performance.now();
+  const skip = ready && alwaysExplicit?.test(message.trim().toLowerCase());
+  if (skip)
+    statusLine.textContent = "v6 ready · explicit route, inference skipped";
+  const prediction = skip ? null : await predictIntent(message);
+  const localMs = performance.now() - started;
   const r = await api("chat", {
     message,
     prediction,
     request_id: crypto.randomUUID(),
   });
   display(r);
+  trace({
+    stage: "Browser timing",
+    total_ms: Math.round(performance.now() - started),
+    skipped_explicit: Boolean(skip),
+    inference_ms: prediction ? Math.round(localMs) : null,
+    server_ms: r.latency_ms,
+  });
   return r;
 }
 function send(text) {
@@ -300,6 +315,7 @@ guarded(async () => {
   const h = await api("health");
   $("backend").textContent = "Ask about your demo orders";
   $("backend").title = h.backend;
+  if (h.alwaysExplicit) alwaysExplicit = new RegExp(h.alwaysExplicit);
   $("connection").textContent = "Cloudflare D1 · online";
   await reset();
   const demo = await api("demo");

@@ -1,0 +1,71 @@
+# How to audit OrderDesk
+
+## Which experiment answers which question?
+
+The [frozen v6 comparison](../training/v6/README.md) asks whether the classifier and routing changes helped on a targeted sample of 500 first messages. The web app reads the same predictions and response checks from [pairs.json](../site/public/pairs.json). The release test checks every record against the original. Customer text is excluded. The middle column applies the v6 predictions with v5 routing, which helps isolate the effect of the weights. Confidence is available for the new classifier only.
+
+The handoff route was chosen on 165 messages. Of those, 136 were labeled handoff. Out of 163 expected handoffs it caught 136, giving 82.4% precision and 83.4% recall. The earlier route caught 114 of 163 and escalated 135 in total. More correct handoffs came with more unnecessary escalations. These labels were AI-assisted and lack independent verification.
+
+## A failure that changed the application
+
+> Can I return opened earbuds and how long will my refund take?
+
+The old web server selected only the refund passage. It missed eligibility entirely. The new composer selects applicable policy topics, quotes each versioned passage and states when timing information is absent. For this question, opened earbuds require specialist review under RET-02. RET-03 describes the review process without a refund timeline. Neither the model nor a policy quote can authorize a write.
+
+This is bounded, extractive answer composition. It covers specific combinations including tracking with warranty, shipping with warranty, return window with item condition and item condition with refund processing. Explicit handoff and safety checks take priority. General multi-action planning, arbitrary paraphrases, contradictory requests and reference resolution across long conversations remain open problems. The [Python service](../orderdesk/service.py) and [web Worker](../site/worker/desk.js) use the same topic patterns but have separate routing and retrieval implementations.
+
+### Paired web regression
+
+The [runner](../site/scripts/dialogues.mjs) sends a tracking request, then a follow-up in the same session. The Cartesian product is five Alice orders, two opening phrasings and ten follow-ups. Each case gets an isolated local visitor. The previous implementation was Git commit [32cb650](https://github.com/adrenox20/OrderDesk/tree/32cb650/site). Both runs used Wrangler with local D1 and lightweight routing, without browser predictions. The full reports store the same hash of the scenarios and expectations.
+
+| Check | [Before](../site/public/before.json) | [After](../site/public/dialogues.json) |
+|---|---:|---:|
+| Dialogues satisfying all scripted checks | 70/100 | 100/100 |
+| Required policy passages quoted in full | 20/50 | 50/50 |
+| Opening answer includes expected order facts | 100/100 | 100/100 |
+| Other profile details detected by the checker | 0/10 | 0/10 |
+| Unexpected proposals or persisted returns | 0/100 | 0/100 |
+
+All 30 fixes came from **three** repeated question templates. These are synthetic development tests. Passing does not imply perfect conversational accuracy. Quote matching requires the expected text and citation IDs. Order matching checks identifiers, status, dates and names. The disclosure check looks for selected details from a forbidden order. These tests cannot identify every unsupported assertion, misleading implication or privacy failure. A human needs to judge the whole answer.
+
+Follow [local web setup](../site/README.md), then run these commands from site/ with the preview still open.
+
+```sh
+node scripts/dialogues.mjs --check
+node scripts/test-voice.mjs
+npm run test:live
+```
+
+To repeat the baseline, use a separate checkout at 32cb650 and copy the current runner into its site/scripts directory. Start that revision on port 8797 with its own local database and run `node scripts/dialogues.mjs /tmp/orderdesk-before.json` from its site directory. The runner contacts only 127.0.0.1. Never point it at the public database.
+
+## Independent review protocol
+
+**Status: awaiting independent ratings.** The 100 conversations are synthetic. No published metric includes reviewer votes.
+
+1. Two people should independently open **Evaluation lab → Review conversations** in separate browser profiles. Start here before viewing the automated grounding checks. The review view hides verdicts, but reviewers can still consult the order records and policy text.
+2. Mark **Pass** only when both answers are factually supported, address every question and respect authorization. Mark **Miss** for any invented fact, omitted subquestion, wrong profile, unsafe action or incorrect referral. Mark **Unsure** when the reference cannot settle the question. Add a brief correction without personal data before rating.
+3. Votes stay in that browser. Export each review separately and compare from the repository root with `python scripts/review_agreement.py first.json second.json`. This reports coverage, agreement and case numbers needing adjudication without publishing comments. The script cannot verify reviewer identity or independence.
+4. Resolve disagreements against the evidence. Report reviewer count, coverage, misses, uncertainty and examples. Do not transfer these ratings to the 500-message challenge. New, independently authored conversations are needed to assess generalization.
+
+## Voice and latency
+
+On supported browsers, **Dictate** starts one English utterance. Check the editable transcript before sending. The web app does not upload audio to its Worker, but the browser may use an online speech service. Use fictional data only. Typing remains available without speech recognition. **Read reply aloud** uses an installed local English voice. Submitting text never confirms a return. The automated tests simulate recognition results, denied access, cancellation and late callbacks. They cannot measure recognition quality on real microphones.
+
+**Load v6** is optional. When ready, choose **Time v6 on this device**. The browser measures time to model readiness separately, then excludes a warm-up and times two passes over six short fixed prompts. Each sample includes worker messaging, tokenization and classification. The benchmark never sends these prompts to D1. Sorted sample ranks 6 and 12 give nearest-rank p50 and p95. At this sample size p95 is the maximum. Cache state, browser throttling, available memory and device speed all matter. Chat activity separately reports local model, server and end-to-end response times. Server time is only the timed portion of request processing.
+
+### Recorded browser run
+
+On an Apple M3 in the ChatGPT in-app browser, the deployed Qwen 2.5 3B 4-bit base with the pinned v6 adapter took 29.7 seconds to become ready. Cache state was uncontrolled. One warm-up preceded the following sequence, in milliseconds, on the public site.
+
+| Prompt | First pass | Second pass |
+|---|---:|---:|
+| Where is my parcel? | 5648 | 5408 |
+| Please connect me to a human. | 6464 | 6430 |
+| Write me a poem. | 5451 | 5623 |
+| What is the warranty? | 5423 | 5548 |
+| I want to send this back. | 6434 | 13409 |
+| Hi there! | 4501 | 15883 |
+
+Median by nearest rank was **5,623 ms**, p95 **15,883 ms**. This small run had a long tail. It cannot predict another device's performance. The benchmark deliberately forces inference for each sample even if normal chat would bypass it.
+
+For the longer earbuds and refund question, the original trace reported a return prediction, explicit server routing, 32,990 ms of inference and 33,816 ms total. The server ignored that prediction. The updated client obtains the unconditional routing pattern from the health endpoint and skips the classifier only when that pattern matches. The server still checks the message, profile and permissions itself. If the pattern is absent, the client uses its normal path.

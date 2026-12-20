@@ -6,6 +6,7 @@
     <title>OrderDesk · Retail support</title>
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/depth.css" />
+    <link rel="stylesheet" href="/tools.css" />
   </head>
   <body>
     <div class="shell">
@@ -190,6 +191,13 @@
                   Send
                 </button>
               </form>
+              <div class="voice-row">
+                <button class="quiet" id="dictate" type="button">Dictate</button
+                ><span role="status" id="voice-note"
+                  >Edit before sending. Your browser may process audio online.
+                  Use demo data only.</span
+                >
+              </div>
               <p class="composer-note">
                 Enter to send · Shift+Enter for a new line
               </p>
@@ -224,6 +232,14 @@
                   <button class="quiet" id="load-model">
                     Load v6 · 1.74 GB
                   </button>
+                  <div class="measure">
+                    <button id="measure" class="quiet">
+                      Time v6 on this device
+                    </button>
+                    <p id="speed" role="status">
+                      Load v6 first. One warm-up and 12 local predictions.
+                    </p>
+                  </div>
                   <details>
                     <summary>Model details &amp; downloads</summary>
                     <small
@@ -316,6 +332,20 @@
             class="panel"
             aria-label="Saved v6 comparison"
           ></section>
+          <section id="lab-tools" class="panel experiments">
+            <div class="tool-tabs" aria-label="Evaluation tools">
+              <button data-tool="pairs" aria-pressed="true">
+                Compare v5 &amp; v6
+              </button>
+              <button data-tool="grounding" aria-pressed="false">
+                Grounding checks
+              </button>
+              <button data-tool="review" aria-pressed="false">
+                Review conversations
+              </button>
+            </div>
+            <div id="tool-body" aria-live="polite">Loading saved records…</div>
+          </section>
           <div id="metrics" class="metrics"></div>
           <div class="panel evaluation">
             <div class="panel-heading">
@@ -425,5 +455,6 @@
     <script src="/model.js"></script>
     <script src="/app.js"></script>
     <script src="/lab.js"></script>
+    <script src="/tools.js"></script>
   </body>
 </html>

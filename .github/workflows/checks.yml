@@ -21,3 +21,16 @@ jobs:
       - run: node --check site/worker/desk.js
       - run: node --check site/public/app.js
       - run: node site/scripts/test-adapter.mjs
+      - run: node site/scripts/test-voice.mjs
+      - run: node --check site/public/model.js
+      - name: Test local Worker against disposable D1 data
+        working-directory: site
+        run: |
+          npm ci
+          npm run db:local
+          npm run dev > /tmp/desk.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 20 --retry-delay 1 --retry-connrefused -fsS http://127.0.0.1:8797/api/health || { cat /tmp/desk.log; exit 1; }
+          npm run test:live
+          node scripts/dialogues.mjs --check

@@ -14,6 +14,15 @@ A customer support assistant that tracks orders, quotes return policies and open
 
 The demo starts in rules mode. Choose **Load v6** on a desktop to run the classifier in your browser. The first load downloads about 1.74 GB of base weights plus the small LoRA adapter. The ZIP above contains the adapter only. Order lookups and confirmations still go to the server. All orders are synthetic.
 
+## What to try in the web app
+
+- Ask **Can I return opened earbuds and how long will my refund take?** Inspect RET-02 and RET-03 in Activity. The policy gives no refund timeline. Try **Track ORD-1042 and explain the warranty** to combine an order lookup with a policy question.
+- Open **Evaluation lab → Compare v5 & v6** to filter 500 saved predictions, including the eight regressions. No model download is needed. **Grounding checks** shows the actual before-and-after replies. **Review conversations** lets reviewers score conversations against source records and export their work.
+- Choose **Dictate** in a supported browser, edit the transcript and send. **Read reply aloud** uses a local English voice. Browser dictation may process audio online. Use fictional data only.
+- After loading the optional model, select **Time v6 on this device** for local prediction latency. The model is unchanged.
+
+**Web regression result.** The lightweight web app passed 70/100 scripted dialogues before the policy fix and 100/100 afterward. Three corrected templates account for all 30 gains across repeated orders and phrasings. Independent human review is pending. [Method, limitations and raw results](docs/validation.md)
+
 ## What changed in v6?
 
 On the same 500 English customer messages, the full assistant went from **396 to 426 passing first turns**. Replaying the new predictions through the previous routing logic separates the contribution of the weights from the routing changes.
@@ -46,6 +55,12 @@ The v6 adapter was trained on 2,140 examples with LoRA updates to query and valu
 | Evaluation | Saved comparisons and live checks | Scenario runner and evaluation lab |
 
 The model cannot authorize a return. The server checks the selected profile and order, requires a pending confirmation and guards against duplicate writes. Demo profile selection is not production authentication. Handoffs, pickups and refunds have no external integration.
+
+## Try the training exercise
+
+[Open the CPU notebook in Colab](https://colab.research.google.com/github/adrenox20/OrderDesk/blob/main/notebooks/OrderDesk-CPU.ipynb) · [View the notebook](notebooks/OrderDesk-CPU.ipynb)
+
+This standalone LoRA exercise uses a separate 135M checkpoint and synthetic examples. It needs no GPU or paid API. A local CPU run reduced training loss from 1.8822 to 0.5491 while only one of six test prompts passed at step 36. The original v6 training run used a different model and dataset.
 
 ## Run locally
 

@@ -1,0 +1,7 @@
+{
+  "RET-02": "earbuds?|opened|sealed|item condition",
+  "RET-01": "return (window|period|deadline|policy)|days.*return|how long.*to return",
+  "RET-03": "refund|money back|pickup",
+  "WAR-01": "warrant|guarantee",
+  "SHIP-01": "shipping|delivery (time|policy|estimate)"
+}

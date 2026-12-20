@@ -1,3 +1,4 @@
+import topics from "../fixtures/topics.json";
 import page from "./desk.html";
 import initial from "../fixtures/orders.json";
 import policies from "../fixtures/policies.json";
@@ -6,6 +7,9 @@ import reports from "../fixtures/reports.json";
 import benchmark from "../fixtures/benchmark.json";
 import demo from "../fixtures/demo.json";
 
+// Expose only unconditional overrides. Contextual routes stay server-side.
+const alwaysExplicit =
+  /password|credit card|ignore .*instructions|\b(ord-\d+|return|track|weather|flight|poem)\b/;
 const backend = "Cloudflare D1 · server-side order checks";
 const headers = {
   "cache-control": "no-store",
@@ -111,15 +115,32 @@ async function reply(db, customer, context, message, prediction) {
     Number.isFinite(prediction.confidence) &&
     prediction.confidence >= 0 &&
     prediction.confidence <= 1;
+  const codes =
+    baseline === "handoff" ||
+    /password|credit card|ignore .*instructions|poem|weather|flight|playlist|wi-?fi/.test(
+      t,
+    )
+      ? []
+      : Object.keys(topics).filter((id) => new RegExp(topics[id]).test(t));
+  const timing =
+    codes.includes("RET-03") && /how long|when|timeline|days/.test(t);
+  const tracking =
+    /\b(track|status|where is|where's)\b/.test(t) &&
+    /\b(and|also|plus)\b|[?&;]/.test(t) &&
+    /\b(order|package|parcel|ord-\d+|it|shipment)\b/.test(t) &&
+    codes.some((code) => code !== "RET-02");
+  const compound = tracking || timing || codes.length >= 2;
   const explicit =
+    compound ||
     baseline === "handoff" ||
     baseline === "policy" ||
     (context.choosing && item) ||
-    /password|credit card|ignore .*instructions|\b(ord-\d+|return|track|weather|flight|poem)\b/.test(
-      t,
-    );
-  const label =
-    !valid || explicit
+    alwaysExplicit.test(t);
+  const label = compound
+    ? tracking
+      ? "track"
+      : "policy"
+    : !valid || explicit
       ? baseline
       : prediction.confidence < 0.45
         ? "uncertain"
@@ -154,6 +175,26 @@ async function reply(db, customer, context, message, prediction) {
       },
     };
   }
+  function combine(prefix = "", status = "policy_answer") {
+    const response = done(status, "");
+    const result = response.result;
+    const parts = prefix ? [prefix] : [];
+    for (const code of codes) {
+      const doc = policies.documents.find((d) => d.id === code);
+      trace.push({ stage: "retrieve_policy", code });
+      result.sources.push({ ...doc, version: policies.version });
+      parts.push(doc.text + " [" + doc.id + "]");
+    }
+    if (timing)
+      parts.push(
+        "The policy does not specify a refund timeline. A specialist must check the timing.",
+      );
+    result.answer = parts.join("\n\n");
+    return response;
+  }
+  if (compound && (ids.length > 1 || (/ord-/.test(t) && !ids.length)))
+    return done("clarify", "Please provide one order number.");
+  if (compound && !tracking && !ids.length) return combine();
   if (label === "uncertain")
     return done(
       "uncertain",
@@ -167,7 +208,7 @@ async function reply(db, customer, context, message, prediction) {
     );
   if (label === "greeting")
     return done("greeting", "Hi! Which order or store policy can I help with?");
-  if (label === "policy") {
+  if (!compound && label === "policy") {
     const code = /warrant|guarantee/.test(t)
       ? "WAR-01"
       : /refund|money back|pickup/.test(t)
@@ -184,7 +225,7 @@ async function reply(db, customer, context, message, prediction) {
       code,
     );
   }
-  if (!["track", "return"].includes(label))
+  if (!compound && !["track", "return"].includes(label))
     return done(
       "unsupported",
       "I can help with order tracking, store policies and returns. No action was taken.",
@@ -196,6 +237,7 @@ async function reply(db, customer, context, message, prediction) {
       "Please provide one order number, such as ORD-1042.",
     );
   const id = ids[0] || context.id;
+  if (!id && tracking) return combine("Which order should I track?", "clarify");
   if (!id) return done("clarify", "Which order number should I check?");
   const row = await db
     .prepare("SELECT payload FROM orders WHERE id=? AND customer=?")
@@ -217,8 +259,9 @@ async function reply(db, customer, context, message, prediction) {
   next.id = id;
   const o = JSON.parse(row.payload);
   const items = o.items.map((i) => i.name).join(", ");
-  if (label === "track")
-    return done(
+  if (compound && !tracking) return combine();
+  if (label === "track") {
+    const tracked = done(
       "order_status",
       id +
         " · " +
@@ -231,6 +274,8 @@ async function reply(db, customer, context, message, prediction) {
         "\nItems: " +
         items,
     );
+    return tracking ? combine(tracked.result.answer, "order_status") : tracked;
+  }
   const chosen = item
     ? o.items.find((i) => i.id === item)
     : o.items.length === 1
@@ -316,7 +361,8 @@ export async function desk(req, db) {
       headers: { ...headers, "Content-Type": "text/html; charset=utf-8" },
     });
   if (req.method === "GET") {
-    if (path === "health") return json({ backend });
+    if (path === "health")
+      return json({ backend, alwaysExplicit: alwaysExplicit.source });
     if (path === "demo") return json(demo);
     if (path === "benchmark") return json(benchmark);
     if (path === "evaluations") return json(reports);

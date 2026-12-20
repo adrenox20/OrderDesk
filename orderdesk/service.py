@@ -7,6 +7,7 @@ import time
 from dataclasses import dataclass, field
 from typing import Callable
 
+from .compound import compose, topics, tracking_clause
 from .model import Planner
 from .retrieval import Retriever
 from .store import POLICIES, Store
@@ -94,23 +95,29 @@ class Desk:
         if getattr(self.planner, "reject", outside_scope)(message):
             event("scope_rejected")
             return finish("unsupported", OUT_OF_SCOPE)
-        event("planning", description="Interpreting the request locally")
-        try:
-            with self.model_lock:
-                plan = self.planner.plan(
-                    message,
-                    dict(
-                        order_id=session.order_id,
-                        item=session.item,
-                        last_turns=session.history[-2:],
-                    ),
+        text = message.lower()
+        codes = topics(text)
+        combined = bool(codes and tracking_clause(text))
+        if codes:
+            plan = dict(intent="track" if combined else "policy", basis="compound")
+        else:
+            event("planning", description="Interpreting the request locally")
+            try:
+                with self.model_lock:
+                    plan = self.planner.plan(
+                        message,
+                        dict(
+                            order_id=session.order_id,
+                            item=session.item,
+                            last_turns=session.history[-2:],
+                        ),
+                    )
+            except Exception:
+                event("model_error", description="No tool was executed")
+                return finish(
+                    "model_error",
+                    "I couldn't interpret that reliably. Please rephrase, or ask a support specialist. No action was taken.",
                 )
-        except Exception:
-            event("model_error", description="No tool was executed")
-            return finish(
-                "model_error",
-                "I couldn't interpret that reliably. Please rephrase, or ask a support specialist. No action was taken.",
-            )
         event("plan", **plan)
         if plan.get("needs_clarification"):
             return finish(
@@ -145,6 +152,15 @@ class Desk:
                     "I can't find that order in this demo customer's account. Check the number or ask a specialist.",
                 )
             session.order_id = selected_id
+        if codes:
+            docs = self.sources(codes)
+            event("grounded_answer", passage_ids=codes)
+            if not combined:
+                return finish("policy_answer", compose(text, docs), docs)
+            if not session.order_id:
+                return finish(
+                    "clarify", "Which order should I track?\n\n" + compose(text, docs), docs
+                )
         intent = plan["intent"]
         if intent == "greeting":
             return finish(
@@ -205,8 +221,9 @@ class Desk:
             event("tool_result", tool="get_order", order_id=order["id"])
             return finish(
                 "order_status",
-                f"{order['id']}: {order['status'].replace('_', ' ')}. {detail}\nItems: {names}.",
-                self.sources(["SHIP-01"]) if not order["delivered"] else [],
+                f"{order['id']}: {order['status'].replace('_', ' ')}. {detail}\nItems: {names}."
+                + ("\n\n" + compose(text, docs) if codes else ""),
+                docs if codes else (self.sources(["SHIP-01"]) if not order["delivered"] else []),
                 order=order,
             )
         item = plan.get("item") or session.item

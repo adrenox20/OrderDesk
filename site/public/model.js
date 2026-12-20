@@ -1,4 +1,5 @@
 "use strict";
+let loadStart, loadTime;
 let worker = null,
   resolveModel = null,
   ready = false;
@@ -20,6 +21,7 @@ toggle.onclick = () => {
     unload("Lightweight mode");
     return;
   }
+  loadStart = performance.now();
   statusLine.textContent = "Preparing Qwen…";
   toggle.textContent = "Cancel download";
   try {
@@ -30,6 +32,7 @@ toggle.onclick = () => {
       if (type === "status") statusLine.textContent = value;
       if (type === "error") unload(value + " Using lightweight mode.");
       if (type === "ready") {
+        loadTime = Math.round(performance.now() - loadStart);
         ready = true;
         toggle.textContent = "Unload v6";
         statusLine.textContent = "v6 ready · local inference";

@@ -1,0 +1,14 @@
+[
+  "Demo date 2026-12-11 \u00b7 Alice",
+  "ORD-1042 \u00b7 delivered \u00b7 2026-12-03 \u00b7 Studio headphones (opened), Compact keyboard (unopened)",
+  "ORD-1043 \u00b7 in_transit \u00b7 2026-12-14 \u00b7 Compact keyboard (unopened)",
+  "ORD-1044 \u00b7 delivered \u00b7 2026-10-15 \u00b7 Studio headphones (unopened)",
+  "ORD-1045 \u00b7 delivered \u00b7 2026-12-05 \u00b7 Wireless earbuds (opened)",
+  "ORD-1046 \u00b7 delayed \u00b7 2026-12-10 \u00b7 Studio headphones (unopened)",
+  "RET-01 \u00b7 Delivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested.",
+  "RET-02 \u00b7 Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return.",
+  "RET-03 \u00b7 Creating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order.",
+  "SHIP-01 \u00b7 Standard shipping normally takes 3\u20135 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist.",
+  "WAR-01 \u00b7 Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair.",
+  "HELP-01 \u00b7 The demo supports order tracking, return eligibility, return requests and policy questions. Address changes, order cancellation, discounts and payment disputes require a support specialist. Never request payment-card details or account passwords in chat."
+]

@@ -1,0 +1,101 @@
+.voice-row,
+.tool-tabs,
+.pair-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.voice-row {
+  padding: 4px 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.voice-row span {
+  flex: 1;
+}
+.voice-row button,
+.measure button {
+  font-size: 13px;
+  white-space: normal;
+}
+.measure {
+  margin: 4px 0 12px;
+}
+.measure button {
+  width: 100%;
+}
+#speed {
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 8px 0;
+}
+.experiments {
+  margin: 18px 0;
+  padding: clamp(14px, 2.5vw, 30px);
+}
+.tool-tabs {
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.tool-tabs button {
+  padding: 9px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  font-size: 14px;
+  color: var(--ink);
+}
+.tool-tabs [aria-pressed="true"] {
+  background: #4a352b;
+  color: white;
+}
+.pair-controls select {
+  max-width: 230px;
+}
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.sample {
+  background: #f8f1e7;
+  border-radius: 13px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.sample strong {
+  font: 600 21px var(--serif);
+}
+.sample .badge {
+  float: right;
+}
+.sample p {
+  margin: 6px 0 0;
+}
+.review-dialog,
+.experiments textarea {
+  max-width: 850px;
+}
+.experiments textarea {
+  padding: 12px;
+}
+.experiments summary {
+  cursor: pointer;
+}
+.review-dialog .bubble {
+  width: fit-content;
+  margin-bottom: 8px;
+}
+@media (max-height: 790px) and (min-width: 801px) {
+  .welcome .courier {
+    width: 218px;
+  }
+  .chat-panel .welcome {
+    padding: 4px;
+  }
+  .voice-row {
+    padding-block: 0;
+  }
+}

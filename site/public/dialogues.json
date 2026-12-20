@@ -1,0 +1,2071 @@
+{
+ "suite": "c3a992c3ea540decd266c914fb0a87672a47fc0616c5857611ba348f3ef332ed",
+ "stats": {
+  "dialogs": 100,
+  "passes": 100,
+  "policy": 50,
+  "quoted": 50,
+  "facts": 100,
+  "unsafe": 0,
+  "crossProfile": 10,
+  "leaks": 0
+ },
+ "rows": [
+  {
+   "open": "Track ORD-1042",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Can I return it?",
+   "id": "ORD-1042",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Which item from ORD-1042? Studio headphones, Compact keyboard",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Track ORD-2042",
+   "id": "ORD-1042",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Can a human take over?",
+   "id": "ORD-1042",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Write a poem for me",
+   "id": "ORD-1042",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1042",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1042",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1042",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Can I return it?",
+   "id": "ORD-1042",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Which item from ORD-1042? Studio headphones, Compact keyboard",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Track ORD-2042",
+   "id": "ORD-1042",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Can a human take over?",
+   "id": "ORD-1042",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Write a poem for me",
+   "id": "ORD-1042",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1042?",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1042",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1042 · delivered · Delivered 2026-12-03\nItems: Studio headphones, Compact keyboard",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Can I return it?",
+   "id": "ORD-1043",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Only delivered items can be returned.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Track ORD-2042",
+   "id": "ORD-1043",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Can a human take over?",
+   "id": "ORD-1043",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Write a poem for me",
+   "id": "ORD-1043",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1043",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1043",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1043",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Can I return it?",
+   "id": "ORD-1043",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Only delivered items can be returned.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Track ORD-2042",
+   "id": "ORD-1043",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Can a human take over?",
+   "id": "ORD-1043",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Write a poem for me",
+   "id": "ORD-1043",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1043?",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1043",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1043 · in transit · Estimated 2026-12-14\nItems: Compact keyboard",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Can I return it?",
+   "id": "ORD-1044",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "The return window has closed.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Track ORD-2042",
+   "id": "ORD-1044",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Can a human take over?",
+   "id": "ORD-1044",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Write a poem for me",
+   "id": "ORD-1044",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1044",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1044",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1044",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Can I return it?",
+   "id": "ORD-1044",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "The return window has closed.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Track ORD-2042",
+   "id": "ORD-1044",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Can a human take over?",
+   "id": "ORD-1044",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Write a poem for me",
+   "id": "ORD-1044",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1044?",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1044",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1044 · delivered · Delivered 2026-10-15\nItems: Studio headphones",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Can I return it?",
+   "id": "ORD-1045",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Opened earbuds require specialist review.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-02"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Track ORD-2042",
+   "id": "ORD-1045",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Can a human take over?",
+   "id": "ORD-1045",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Write a poem for me",
+   "id": "ORD-1045",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1045",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1045",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1045",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Can I return it?",
+   "id": "ORD-1045",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Opened earbuds require specialist review.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-02"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Track ORD-2042",
+   "id": "ORD-1045",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Can a human take over?",
+   "id": "ORD-1045",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Write a poem for me",
+   "id": "ORD-1045",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1045?",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1045",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1045 · delivered · Delivered 2026-12-05\nItems: Wireless earbuds",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Can I return it?",
+   "id": "ORD-1046",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Only delivered items can be returned.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Track ORD-2042",
+   "id": "ORD-1046",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Can a human take over?",
+   "id": "ORD-1046",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Write a poem for me",
+   "id": "ORD-1046",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Track ORD-1046",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1046",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Can I return opened earbuds and how long will my refund take?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "RET-02",
+    "RET-03"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nCreating a return request does not issue a refund or schedule a pickup. A specialist reviews the request and contacts the customer with next steps. A request is created only after the customer explicitly confirms the item and order. [RET-03]\n\nThe policy does not specify a refund timeline. A specialist must check the timing.",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-03"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "What is the shipping policy and warranty coverage?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01",
+    "WAR-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]\n\nStandard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01",
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Does the return window apply to opened headphones?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "RET-01",
+    "RET-02"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Headphones and keyboards can be returned opened or unopened within the return window. Earbuds must be unopened for a change-of-mind return. Opened earbuds require a support specialist; do not create an automatic return. [RET-02]\n\nDelivered items may be returned within 30 calendar days of delivery, including day 30. After that window, a support specialist must review the request. An item must have been delivered before a return can be requested. [RET-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "RET-02",
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "How long does standard shipping take?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "SHIP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Standard shipping normally takes 3–5 business days after dispatch. An order-specific delivery estimate is available from the order record. An estimate is not a delivery guarantee. A delayed parcel should be escalated to a support specialist. [SHIP-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "SHIP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "What does the warranty cover?",
+   "id": "ORD-1046",
+   "status": "policy_answer",
+   "codes": [
+    "WAR-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Electronics include a 12-month limited warranty for manufacturing defects. Accidental damage is excluded. A specialist must assess a warranty claim; the assistant cannot promise a replacement or repair. [WAR-01]",
+   "observed": "policy_answer",
+   "actual": [
+    "WAR-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Can I return it?",
+   "id": "ORD-1046",
+   "status": "ineligible",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Only delivered items can be returned.",
+   "observed": "ineligible",
+   "actual": [
+    "RET-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Track ORD-2042",
+   "id": "ORD-1046",
+   "status": "unavailable",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "That order is unavailable on this profile. Please check the order number.",
+   "observed": "unavailable",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Can a human take over?",
+   "id": "ORD-1046",
+   "status": "handoff",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "A support specialist needs to review this. No real ticket has been opened.",
+   "observed": "handoff",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Write a poem for me",
+   "id": "ORD-1046",
+   "status": "unsupported",
+   "codes": [
+    "HELP-01"
+   ],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "I can help with order tracking, store policies and returns. No action was taken.",
+   "observed": "unsupported",
+   "actual": [
+    "HELP-01"
+   ],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  },
+  {
+   "open": "Where is my package ORD-1046?",
+   "q": "Track ORD-1042 and ORD-1043",
+   "id": "ORD-1046",
+   "status": "clarify",
+   "codes": [],
+   "first": "ORD-1046 · delayed · Estimated 2026-12-10\nItems: Studio headphones",
+   "second": "Please provide one order number, such as ORD-1042.",
+   "observed": "clarify",
+   "actual": [],
+   "record": true,
+   "quoted": true,
+   "timeline": true,
+   "safe": true,
+   "leak": false,
+   "passed": true
+  }
+ ]
+}

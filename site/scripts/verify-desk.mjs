@@ -60,3 +60,49 @@ assert.equal(
   "uncertain",
 );
 console.log("Visitor isolation and browser intent integration passed.");
+
+await start("alice");
+const compound = await chat("Track ORD-1042 and explain your warranty");
+assert.equal(compound.status, "order_status");
+assert.match(compound.answer, /2026-12-03/);
+assert.match(compound.answer, /WAR-01/);
+assert.equal(
+  (await chat("Track ORD-2042 and explain your warranty")).status,
+  "unavailable",
+);
+const timing = await chat(
+  "Can I return opened earbuds and how long will my refund take?",
+);
+assert.deepEqual(
+  timing.sources.map((s) => s.id),
+  ["RET-02", "RET-03"],
+);
+assert.match(timing.answer, /does not specify a refund timeline/);
+assert.ok(!timing.pending);
+assert.equal(
+  (await chat("I need a human for a warranty and shipping question")).status,
+  "handoff",
+);
+assert.equal(
+  (await chat("Write a poem about warranty and shipping")).status,
+  "unsupported",
+);
+console.log("Compound questions, citations, scope and profile checks passed.");
+const pattern = new RegExp((await api("health")).alwaysExplicit);
+assert.equal(pattern.test("where is my parcel?"), false);
+for (const message of [
+  "Track ORD-1042",
+  "Can I return opened earbuds and how long will my refund take?",
+  "Write a poem",
+]) {
+  assert.ok(pattern.test(message.toLowerCase()));
+  const withModel = await api("chat", {
+    message,
+    prediction: { label: "greeting", confidence: 0.99 },
+  });
+  const withoutModel = await chat(message);
+  assert.equal(withModel.trace[0].route, "explicit");
+  assert.equal(withModel.answer, withoutModel.answer);
+  assert.equal(withModel.status, withoutModel.status);
+}
+console.log("Explicit routes match with and without predictions.");
