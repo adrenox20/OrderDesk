@@ -39,6 +39,8 @@ function setup(available = true) {
 assert.equal(setup(false)[0].hidden, true);
 const [button, note, input, win] = setup();
 button.onclick();
+last.say("Track");
+last.say("Track order 10");
 last.say("Track order 1 0 4 2");
 last.onend();
 assert.equal(input.value, "Track ORD-1042");
@@ -62,3 +64,12 @@ assert.equal(input.value, "Track ORD-1042");
 console.log(
   "Dictation fallback, editing, cancellation, length and permission checks passed.",
 );
+
+input.value = "Please";
+button.onclick();
+last.say("track");
+last.onresult({
+  results: [[{ transcript: "track order" }], [{ transcript: "1042" }]],
+});
+last.onend();
+assert.equal(input.value, "Please track ORD-1042");

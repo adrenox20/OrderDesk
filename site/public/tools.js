@@ -32,6 +32,8 @@
     }
     try {
       const r = (recognition = new Speech());
+      // Chrome can revise a single utterance across successive result events.
+      const draft = field.value;
       r.lang = "en-IN";
       r.interimResults = false;
       r.continuous = false;
@@ -39,14 +41,18 @@
       note.textContent = "Listening… Speak one message.";
       r.onresult = (e) => {
         if (recognition !== r) return;
-        const words = e.results[0][0].transcript
+        const words = Array.from(e.results, (result) =>
+          result[0].transcript.trim(),
+        )
+          .join(" ")
           .trim()
           .replace(
             /\b(?:order|ord)\s*[- ]?\s*((?:\d[\s-]*){3}\d)\b/gi,
             (_, digits) => "ORD-" + digits.replace(/\D/g, ""),
           );
-        const combined = [field.value.trim(), words].filter(Boolean).join(" ");
+        const combined = [draft.trim(), words].filter(Boolean).join(" ");
         if (combined.length > 1200) {
+          field.value = draft;
           note.textContent = "Transcript too long. Try a shorter message.";
           return;
         }

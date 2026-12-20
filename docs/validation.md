@@ -73,3 +73,17 @@ For the longer earbuds and refund question, the original trace reported a return
 After deployment, I repeated the exact same question on the public site with v6 loaded. The client reported `skipped_explicit: true`, no inference time, and **700 ms total**. Both versions returned the same RET-02 and RET-03 quotes and timing disclaimer. This was **one observation per version**, with no control over network variability or competing work. It demonstrates removal of unnecessary inference for that question. It does not establish a typical speedup.
 
 As a control, “Where is my parcel?” still used the browser v6 route. The model predicted tracking and the assistant requested an order number. The trace reported 6,140 ms of inference and 6,787 ms total. Visitors can keep lightweight mode enabled on slower devices.
+
+### Chrome speech check
+
+A local test page supplied three synthesized 16 kHz speech recordings directly to Chrome's speech recognizer as audio tracks, with microphone access disabled. It used the OrderDesk dictation handler with an alternate input source and stopped listening after each clip. This tests the recognizer and transcript handling independently of the microphone.
+
+The first run exposed repeated partial transcripts. The corrected handler keeps the draft that existed before recording and replaces the current utterance as the recognizer revises it. Each final transcript was then submitted to the live chat separately.
+
+| Spoken request | Editable text after the fix | Live response |
+|---|---|---|
+| Track order one zero four two. | Track ORD-1042 | Delivered on 2026-12-03 |
+| What does the warranty cover? | What does the warranty cover | WAR-01 |
+| Can I return opened earbuds and how long will my refund take? | Can I return open earbuds and how long will my refund take | RET-02 and RET-03, no timeline promised |
+
+The third clip lost the ending of “opened”. All three routes were appropriate, but the sample is tiny and synthetic. The test excludes actual microphone permission, room noise and human voices. The automated regression test covers repeated partial results and multi-part transcripts.
