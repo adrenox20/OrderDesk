@@ -1,0 +1,30 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp -R public/. dist/ && cp worker/desk.html dist/index.html && cp worker/review.html dist/review.html",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/review/results", "destination": "/review.html" },
+    { "source": "/review", "destination": "/review.html" },
+    { "source": "/api/:route*", "destination": "/api/gateway?route=:route*" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Referrer-Policy", "value": "no-referrer" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    },
+    {
+      "source": "/review(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
+        }
+      ]
+    }
+  ]
+}
