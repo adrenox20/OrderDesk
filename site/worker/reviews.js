@@ -63,13 +63,51 @@ export async function reviews(request, db, adminDigest) {
     return error("Invalid browser key", 401);
   const reviewer = await digest(key);
   if (request.method === "GET") {
+    // One write serializes simultaneous draws. Count each live reservation
+    // only until its owner rates that case. Never change a returning set.
+    const now = Date.now();
+    const set = await db
+      .prepare(
+        `
+      INSERT INTO review_sets(suite, reviewer, indices, expires)
+      VALUES (?1, ?2, (
+        WITH RECURSIVE cases(i) AS (
+          SELECT 0 UNION ALL SELECT i+1 FROM cases WHERE i<99
+        ), load AS (
+          SELECT case_index AS i, reviewer, 1 AS rated
+          FROM conversation_reviews WHERE suite=?1
+          UNION ALL
+          SELECT j.value, s.reviewer, 0
+          FROM review_sets s, json_each(s.indices) j
+          WHERE s.suite=?1 AND s.expires>?3 AND NOT EXISTS (
+            SELECT 1 FROM conversation_reviews r WHERE r.suite=?1
+            AND r.reviewer=s.reviewer AND r.case_index=j.value
+          )
+        )
+        SELECT json_group_array(i) FROM (
+          SELECT cases.i FROM cases LEFT JOIN load ON cases.i=load.i
+          GROUP BY cases.i
+          ORDER BY max(CASE WHEN reviewer=?2 THEN 1 ELSE 0 END) DESC,
+            count(load.i), coalesce(sum(rated),0), random() LIMIT 10
+        )
+      ), ?4)
+      ON CONFLICT(suite,reviewer) DO UPDATE SET expires=excluded.expires
+      RETURNING indices
+    `,
+      )
+      .bind(suite, reviewer, now, now + 1800000)
+      .first();
     const { results } = await db
       .prepare(
         "SELECT case_index AS idx,rating,note,updated FROM conversation_reviews WHERE suite=? AND reviewer=? ORDER BY case_index",
       )
       .bind(suite, reviewer)
       .all();
-    return json({ code: reviewer.slice(0, 8), rows: results });
+    return json({
+      code: reviewer.slice(0, 8),
+      indices: JSON.parse(set.indices),
+      rows: results,
+    });
   }
   if (request.method !== "POST") return error("Use POST", 405);
   if (
@@ -88,6 +126,16 @@ export async function reviews(request, db, adminDigest) {
   )
     return error("Invalid review");
   const { idx, rating } = data;
+  const set = await db
+    .prepare("SELECT indices FROM review_sets WHERE suite=? AND reviewer=?")
+    .bind(suite, reviewer)
+    .first();
+  if (!set || !JSON.parse(set.indices).includes(idx))
+    return error("Outside your review set", 403);
+  await db
+    .prepare("UPDATE review_sets SET expires=? WHERE suite=? AND reviewer=?")
+    .bind(Date.now() + 1800000, suite, reviewer)
+    .run();
   if (rating === null) {
     await db
       .prepare(

@@ -29,7 +29,17 @@ assert.equal(cases.length, 100);
 assert.ok(
   cases.every((r) => Object.keys(r).sort().join() === "first,open,q,second"),
 );
-const record = { idx: 1, rating: "Miss", note: "local test only" };
+const keys = [a, b, ...Array.from({ length: 8 }, () => crypto.randomUUID())];
+const sets = await Promise.all(keys.map((k) => call(k)));
+const ids = sets.flatMap((s) => s.indices);
+assert.ok(sets.every((s) => s.indices.length === 10));
+assert.equal(new Set(ids).size, 100);
+assert.deepEqual((await call(a)).indices, sets[0].indices);
+const record = {
+  idx: sets[0].indices[0],
+  rating: "Miss",
+  note: "local test only",
+};
 await call("", null, 401);
 await call(a, null, 403, "/api/review/results");
 await call(a, record, 403, "/api/review", "https://example.org");
@@ -40,10 +50,11 @@ for (const invalid of [
   { note: "X".repeat(401) },
 ])
   await call(a, { ...record, ...invalid }, 400);
+await call(b, record, 403);
 await call(a, record);
 assert.equal((await call(a)).rows[0].note, record.note);
 assert.deepEqual((await call(b)).rows, []);
-await call(b, { ...record, rating: "Pass", note: "" });
+await call(b, { ...record, idx: sets[1].indices[0], rating: "Pass", note: "" });
 await call(a, { ...record, rating: "Unsure" });
 const me = await call(a);
 assert.equal(me.rows.length, 1);
@@ -60,7 +71,7 @@ if (process.argv.includes("--admin")) {
 }
 await call(a, { ...record, rating: null });
 assert.equal((await call(b)).rows.length, 1);
-await call(b, { ...record, rating: null });
+await call(b, { ...record, idx: sets[1].indices[0], rating: null });
 assert.deepEqual((await call(a)).rows, []);
 console.log(
   "Review persistence, updates, isolation, validation, dashboard access and removal passed.",

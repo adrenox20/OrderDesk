@@ -260,7 +260,7 @@
     add(body, "h2", "Invite independent reviewers");
     paragraph(
       body,
-      "Share the review page. Ratings save to the database as each person works. The page hides automated scores and other people's votes.",
+      "Each friend gets 10 random conversations, prioritizing cases with fewer reviews. Ratings save to the database as each person works. The page hides automated scores and other people's votes.",
     );
     const link = add(body, "a", "Open review page");
     link.href = "/review";

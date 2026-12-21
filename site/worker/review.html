@@ -7,7 +7,7 @@
     <title>OrderDesk · Conversation review</title>
     <link rel="icon" href="/favicon.svg" />
     <link rel="stylesheet" href="/review.css" />
-    <script defer src="/review.js"></script>
+    <script defer src="/review.js?v=10"></script>
   </head>
   <body>
     <header>
@@ -20,18 +20,31 @@
     </header>
     <main class="wrap">
       <div id="notice" role="status">Opening review…</div>
+      <section hidden id="intro" class="paper">
+        <h1>Review 10 conversations</h1>
+        <p>
+          Read two replies in each conversation and check them against the store
+          records. Choose Pass if both are correct and complete, Miss if either
+          is wrong or incomplete, or Unsure if you can’t tell.
+        </p>
+        <p>
+          Each choice saves automatically. Return in this browser to resume.
+        </p>
+        <button id="start">Start review</button>
+      </section>
       <section hidden id="review">
         <div class="heading">
           <div>
             <h1>Did the assistant get it right?</h1>
             <p>
-              Check both replies against Alice’s demo orders and the store
-              policies. Each rating and optional note saves automatically.
+              Review 10 conversations. Check both replies against Alice’s demo
+              orders and the store policies. Each rating and optional note saves
+              automatically.
             </p>
           </div>
           <div>
             <label for="progress" id="count">Loading</label
-            ><progress id="progress" max="100" value="0"></progress>
+            ><progress id="progress" max="10" value="0"></progress>
           </div>
         </div>
         <div class="layout">

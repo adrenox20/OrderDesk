@@ -39,17 +39,32 @@ async function review() {
   const name = "orderdesk-review-session-v1";
   let key;
   try {
-    key = localStorage.getItem(name) || crypto.randomUUID();
+    key = localStorage.getItem(name);
+    if (!key) {
+      notice("");
+      el("intro").hidden = false;
+      await new Promise((resolve) => {
+        el("start").onclick = resolve;
+      });
+      el("intro").hidden = true;
+      notice("Choosing your conversations…");
+      key = localStorage.getItem(name) || crypto.randomUUID();
+    }
     localStorage.setItem(name, key);
   } catch {
     throw Error("Enable site storage so your private review can resume.");
   }
-  const [state, rows, refs] = await Promise.all([
+  const [state, all, refs] = await Promise.all([
     request(key),
     load("/review-cases.json"),
     load("/references.json"),
   ]);
-  const votes = new Map(state.rows.map((r) => [r.idx, r]));
+  const rows = state.indices.map((i) => all[i]);
+  const votes = new Map();
+  for (const r of state.rows) {
+    const position = state.indices.indexOf(r.idx);
+    if (position >= 0) votes.set(position, r);
+  }
   const firstMissing = () => rows.findIndex((_, i) => !votes.has(i));
   let idx = Math.max(0, firstMissing()),
     busy = false;
@@ -105,7 +120,7 @@ async function review() {
     const complete = votes.size === rows.length;
     notice(
       complete
-        ? "Thank you. All 100 ratings are saved. You can close this page or revise a rating."
+        ? "Thank you. All 10 ratings are saved. You can close this page or revise a rating."
         : "",
     );
     report(
@@ -151,7 +166,11 @@ async function review() {
     try {
       const old = idx,
         existing = votes.has(old);
-      const row = await request(key, { idx: old, rating, note: note.value });
+      const row = await request(key, {
+        idx: state.indices[old],
+        rating,
+        note: note.value,
+      });
       if (row.removed) votes.delete(old);
       else votes.set(old, row);
       drafts.delete(old);
@@ -214,7 +233,7 @@ async function admin() {
         byCase[row.idx].push(row);
       }
       const finished = [...people.values()].filter(
-        (v) => v.length === cases.length,
+        (v) => v.length >= 10,
       ).length;
       const totals = el("totals"),
         list = el("people"),
@@ -245,9 +264,11 @@ async function admin() {
         add(
           list,
           "p",
-          id.slice(0, 8) + " · " + v.length + "/100 · " + counts(v),
+          id.slice(0, 8) + " · " + v.length + "/10 · " + counts(v),
         );
-      add(answers, "h2", "Conversation feedback");
+      const covered = byCase.filter((v) => v.length).length;
+      add(answers, "h2", covered + " / 100 cases reviewed");
+      add(answers, "p", 100 - covered + " still need a first rating.");
       const disputed = (v) =>
         v.some((r) => r.rating === "Unsure") ||
         new Set(v.map((r) => r.rating)).size > 1;
