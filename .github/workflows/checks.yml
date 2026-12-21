@@ -22,6 +22,7 @@ jobs:
       - run: node --check site/public/app.js
       - run: node site/scripts/test-adapter.mjs
       - run: node site/scripts/test-comparison.mjs
+      - run: node --check site/public/inline-results.js
       - run: node site/scripts/test-voice.mjs
       - run: node --check site/public/model.js
       - name: Test local Worker against disposable D1 data

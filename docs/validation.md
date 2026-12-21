@@ -90,7 +90,7 @@ The third clip lost the ending of “opened”. All three routes were appropriat
 
 ## Web rules vs v6
 
-[Interactive replay](https://orderdesk-adrenox20.vercel.app/comparison.html) · [500 paired outcomes](../site/public/rules-v6.json) · [Scorer](../site/scripts/replay.mjs)
+[Interactive replay](https://orderdesk-adrenox20.vercel.app/#comparison) · [500 paired outcomes](../site/public/rules-v6.json) · [Scorer](../site/scripts/replay.mjs)
 
 The replay checks all 500 message hashes against the frozen v6 manifest. Each message goes through the same Worker reply function with an empty Alice context twice. Rules receive no prediction. The second pass receives the matching saved Colab label and confidence. Explicit rules determine 188 outcomes in both arms. The other 312 use the 0.45 threshold in the assisted arm. No order lookup or write is needed, and any attempted database use fails the replay.
 

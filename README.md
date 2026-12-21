@@ -8,7 +8,7 @@ A customer support assistant that tracks orders, quotes return policies and open
 
 ## Does the model help?
 
-[Explore rules vs v6 on 500 messages](https://orderdesk-adrenox20.vercel.app/comparison.html) without downloading the model.
+[Explore rules vs v6 on 500 messages](https://orderdesk-adrenox20.vercel.app/#comparison) without downloading the model.
 
 | Web first-turn checks | Passed | Rate |
 |---|---:|---:|

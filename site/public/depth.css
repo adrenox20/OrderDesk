@@ -820,3 +820,33 @@ textarea::placeholder {
     font-size: 12px;
   }
 }
+
+#comparison {
+  margin-bottom: 18px;
+  padding: 0;
+  scroll-margin-top: 12px;
+}
+#comparison summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding: 14px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+#comparison summary::-webkit-details-marker { display: none; }
+#comparison small { display: block; margin-top: 3px; color: var(--muted); }
+#comparison .lift { font-weight: 650; font-variant-numeric: tabular-nums; }
+#comparison b { color: #116454; background: #e2f2e8; padding: 5px 10px; border-radius: 12px; }
+#comparison .expand-results { margin-left: auto; text-decoration: underline; }
+#comparison .expand-results::after { content: " ↓"; }
+#comparison[open] .expand-results { font-size: 0; }
+#comparison[open] .expand-results::after { content: "Hide results ↑"; font-size: 14px; }
+#inline-report { background: #f8f2e9; }
+#close-results { display: block; margin: 12px auto; }
+@media (max-width: 640px) {
+  #comparison summary { gap: 8px; padding: 12px; font-size: 13px; }
+  #comparison summary > span:first-child, #comparison .lift { width: 100%; }
+  #comparison small { display: inline; margin-left: 6px; }
+}
