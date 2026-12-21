@@ -23,3 +23,9 @@ The last command checks the public Hugging Face download. The HTTP tests simulat
 ## Conversation and voice tests
 
 With the local preview running, use `node scripts/dialogues.mjs --check` to compare the current Worker to all 100 recorded dialogues. Run `node scripts/test-voice.mjs` to check simulated dictation without granting microphone access. See the [validation guide](../docs/validation.md) for review instructions, benchmark details and known gaps.
+
+## Independent reviews
+
+The public page at /review assigns each browser a random key stored in localStorage. The server stores its SHA-256 digest, case index, rating, optional note, timestamp and suite version. A unique index prevents duplicate ratings from the same browser for one case. No automated verdicts are included in the reviewer fixture. The public benchmark is still accessible separately. For a new suite, regenerate review-cases.json and change the suite identifier before collecting ratings.
+
+For local organizer access, generate a random key with Python's secrets.token_urlsafe(32), keep it private and store only its SHA-256 hex digest as REVIEW_ADMIN_DIGEST in the ignored .dev.vars file. Use the same secret binding on your own deployment. Enter the original key at /review/results. Without the digest, results access stays disabled. Never put a key in a share link or commit it. Run node scripts/test-reviews.mjs with the local preview up to verify persistence and isolation.

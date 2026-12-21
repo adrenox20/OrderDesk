@@ -33,4 +33,5 @@ jobs:
           trap 'kill "$server" || true' EXIT
           curl --retry 20 --retry-delay 1 --retry-connrefused -fsS http://127.0.0.1:8797/api/health || { cat /tmp/desk.log; exit 1; }
           npm run test:live
+          node scripts/test-reviews.mjs
           node scripts/dialogues.mjs --check

@@ -257,6 +257,39 @@
     );
   }
   function review() {
+    add(body, "h2", "Invite independent reviewers");
+    paragraph(
+      body,
+      "Share the review page. Ratings save to the database as each person works. The page hides automated scores and other people's votes.",
+    );
+    const link = add(body, "a", "Open review page");
+    link.href = "/review";
+    const url = new URL("/review", location.origin).href;
+    button(body, "Copy review link", async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+        feedback.textContent = "Link copied.";
+      } catch {
+        feedback.textContent = url;
+      }
+    });
+    const feedback = paragraph(body, url);
+    const admin = add(body, "a", "Organizer results");
+    admin.href = "/review/results";
+    try {
+      if (localStorage.getItem("orderdesk-review-" + current.suite + "-2")) {
+        paragraph(
+          body,
+          "Older ratings on this device remain local and will not be uploaded.",
+        );
+        button(body, "View old local ratings", () => {
+          body.replaceChildren();
+          legacyReview();
+        });
+      }
+    } catch {}
+  }
+  function legacyReview() {
     const key = "orderdesk-review-" + current.suite + "-2";
     let votes = {};
     try {
