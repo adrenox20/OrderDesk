@@ -1,6 +1,6 @@
 # OrderDesk
 
-[![Offline checks](https://github.com/adrenox20/OrderDesk/actions/workflows/checks.yml/badge.svg)](https://github.com/adrenox20/OrderDesk/actions/workflows/checks.yml)
+![Project status](https://img.shields.io/badge/project-completed-28785C) [![Offline checks](https://github.com/adrenox20/OrderDesk/actions/workflows/checks.yml/badge.svg)](https://github.com/adrenox20/OrderDesk/actions/workflows/checks.yml)
 
 A customer support assistant that tracks orders, quotes return policies and opens returns after confirmation. A fine-tuned Qwen2.5-3B model classifies the request. Application code looks up the order, checks eligibility and controls writes.
 
