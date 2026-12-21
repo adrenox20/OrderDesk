@@ -6,6 +6,19 @@ A customer support assistant that tracks orders, quotes return policies and open
 
 **[Try the live demo](https://orderdesk-adrenox20.vercel.app/)** · [Hugging Face model](https://huggingface.co/adrenox12/OrderDesk-v6-Qwen2.5-3B-LoRA) · [Download v6 adapter](https://orderdesk-adrenox20.vercel.app/v6/OrderDesk-v6.zip) · [Evaluation report](training/v6/README.md)
 
+## Does the model help?
+
+[Explore rules vs v6 on 500 messages](https://orderdesk-adrenox20.vercel.app/comparison.html) without downloading the model.
+
+| Web first-turn checks | Passed | Rate |
+|---|---:|---:|
+| Rules alone | 322/500 | 64.4% |
+| Same rules with saved v6 predictions | 390/500 | 78.0% |
+
+The model fixed 93 misses and introduced 25 regressions. Handoff improved from 35/163 to 110/163. Tracking fell from 59/65 to 42/65. Excluding handoff, the model lost seven passes overall.
+
+This [paired replay](docs/validation.md#web-rules-vs-v6) uses saved Colab predictions and the web reply code. The 85.2% Python result below uses different routing. Browser quantization can also change predictions.
+
 ## Try a return
 
 1. Open the demo as Alice and send **Track ORD-1042**. Compare the reply with the order details.

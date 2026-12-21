@@ -87,3 +87,25 @@ The first run exposed repeated partial transcripts. The corrected handler keeps 
 | Can I return opened earbuds and how long will my refund take? | Can I return open earbuds and how long will my refund take | RET-02 and RET-03, no timeline promised |
 
 The third clip lost the ending of “opened”. All three routes were appropriate, but the sample is tiny and synthetic. The test excludes actual microphone permission, room noise and human voices. The automated regression test covers repeated partial results and multi-part transcripts.
+
+## Web rules vs v6
+
+[Interactive replay](https://orderdesk-adrenox20.vercel.app/comparison.html) · [500 paired outcomes](../site/public/rules-v6.json) · [Scorer](../site/scripts/replay.mjs)
+
+The replay checks all 500 message hashes against the frozen v6 manifest. Each message goes through the same Worker reply function with an empty Alice context twice. Rules receive no prediction. The second pass receives the matching saved Colab label and confidence. Explicit rules determine 188 outcomes in both arms. The other 312 use the 0.45 threshold in the assisted arm. No order lookup or write is needed, and any attempted database use fails the replay.
+
+A pass requires the expected intent and status, nonempty answer, no pending action, the required policy citation or HELP-01 for handoff, and an order-number question for tracking or returns. The web app includes HELP-01 on unsupported replies, so both arms allow that static citation with no other tools. Python uses a different routing and citation policy. This measures the effect of adding v6 to the web rules, not the effect of fine-tuning over an untouched base model.
+
+| Expected intent | Cases | Rules passed | With v6 | Fixed | Regressed |
+|---|---:|---:|---:|---:|---:|
+| Handoff | 163 | 35 | 110 | 75 | 0 |
+| Unsupported | 139 | 104 | 114 | 15 | 5 |
+| Tracking | 65 | 59 | 42 | 0 | 17 |
+| Return | 53 | 48 | 45 | 0 | 3 |
+| Greeting | 59 | 57 | 59 | 2 | 0 |
+| Policy | 21 | 19 | 20 | 1 | 0 |
+| Total | 500 | 322 | 390 | 93 | 25 |
+
+Both passed 297 cases and both missed 85. The challenge is enriched for handoff and unsupported messages, with AI-assisted labels. It does not establish production resolution rates or the accuracy of fresh quantized browser inference.
+
+From site/ after npm ci, run `node scripts/test-comparison.mjs` to audit the public report. To reproduce the replies, run `node scripts/replay.mjs --check` with the private pool from training/v6/pools.py, or pass a JSON file of [id, cleaned message] pairs as an additional argument. Raw customer text is excluded from the public report.

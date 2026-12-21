@@ -8,5 +8,9 @@
     "test": "node scripts/test-adapter.mjs",
     "test:live": "node scripts/verify-desk.mjs"
   },
-  "devDependencies": {"wrangler": "4.92.0", "prettier": "3.6.2"}
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "prettier": "3.6.2",
+    "wrangler": "4.92.0"
+  }
 }

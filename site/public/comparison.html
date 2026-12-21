@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rules vs v6 · OrderDesk</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/review.css" />
+    <style>
+      main.wrap {
+        max-width: 850px;
+        padding: 32px 0 64px;
+      }
+      h1 {
+        font: bold clamp(32px, 6vw, 54px) / 1.08 Georgia;
+        letter-spacing: -0.04em;
+        margin: 12px 0;
+      }
+      h2 {
+        font: bold 25px Georgia;
+        margin: 24px 0 12px;
+      }
+      a {
+        color: var(--rust);
+      }
+      .paper {
+        padding: clamp(14px, 3vw, 28px);
+        margin: 20px 0;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .row b {
+        font-size: 1.35rem;
+      }
+      .track {
+        height: 12px;
+        background: #eee4d6;
+        border-radius: 12px;
+        margin: 6px 0 18px;
+      }
+      .track div {
+        height: 100%;
+        background: #907866;
+        border-radius: inherit;
+      }
+      #v6 {
+        background: #116454;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+        font-size: clamp(12px, 2.5vw, 16px);
+      }
+      th,
+      td {
+        padding: 10px 2px;
+        border-bottom: 1px solid var(--line);
+      }
+      th:first-child {
+        text-align: left;
+      }
+      .win {
+        color: #116454;
+      }
+      .loss {
+        color: var(--rust);
+      }
+      small {
+        color: var(--muted);
+      }
+      select {
+        max-width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="/">OrderDesk</a
+        ><a href="/">Open support chat →</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <small>WEB ROUTING · 500 PAIRED FIRST TURNS</small>
+      <h1>What did v6 change?</h1>
+      <p>
+        We replayed the same customer messages through the web app’s reply
+        logic, first with rules alone and then with saved predictions from the
+        fine-tuned Qwen model. No model download is required.
+      </p>
+      <section class="paper" id="summary" aria-live="polite">
+        Loading results…
+      </section>
+      <h2>Where the difference came from</h2>
+      <p>
+        Handoffs accounted for 75 extra passes. Across the other five categories
+        combined, v6 passed seven fewer cases. Tracking was the largest
+        regression.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Intent</th>
+            <th>Rules</th>
+            <th>With v6</th>
+            <th>Net passes</th>
+          </tr>
+        </thead>
+        <tbody id="groups"></tbody>
+      </table>
+      <section class="paper">
+        <h2>Inspect individual decisions</h2>
+        <p>
+          Case 1134014 needed a specialist. Rules rejected it as unsupported and
+          v6 routed it to handoff. In case 1115763, v6 escalated a tracking
+          question that rules handled correctly.
+        </p>
+        <label for="filter">Show cases</label>
+        <select id="filter">
+          <option value="gain">Fixed by v6</option>
+          <option value="loss">Regressions</option>
+          <option value="both">Both passed</option>
+          <option value="neither">Both missed</option>
+        </select>
+        <p id="count"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Expected</th>
+              <th>Rules</th>
+              <th>With v6</th>
+            </tr>
+          </thead>
+          <tbody id="cases"></tbody>
+        </table>
+        <div class="row">
+          <button id="prev">Previous</button><button id="next">Next</button>
+        </div>
+      </section>
+      <h2>How to read the scores</h2>
+      <p>
+        Each case starts with a fresh session. A pass requires the right intent,
+        response status, required policy evidence or order-number question, and
+        no pending transaction. A correct clarification counts as a pass. These
+        scores measure the first reply only.
+      </p>
+      <p>
+        Both modes kept the same explicit rules, which decided 188 cases. The
+        other 312 could use v6 with a 0.45 confidence threshold. The predictions
+        came from the saved Colab run. The browser’s quantized model may predict
+        differently. The separate 85.2% result in the evaluation lab used Python
+        routing.
+      </p>
+      <p>
+        This English support sample has 302 handoff or unsupported messages.
+        Labels were AI-assisted and lack independent human verification. The mix
+        matters, so the gain may differ on another workload.
+      </p>
+      <a href="/rules-v6.json" download>Download 500 paired results</a> ·
+      <a
+        href="https://github.com/adrenox20/OrderDesk/blob/main/site/scripts/replay.mjs"
+        >Scoring code</a
+      >
+    </main>
+    <script src="/comparison.js"></script>
+  </body>
+</html>

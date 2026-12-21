@@ -96,7 +96,7 @@ function intent(t) {
   }
   return best >= 0.48 ? label : "unsupported";
 }
-async function reply(db, customer, context, message, prediction) {
+export async function reply(db, customer, context, message, prediction) {
   const t = message.trim().toLowerCase();
   const start = Date.now();
   const ids = [...new Set(t.toUpperCase().match(/\bORD-\d+\b/g) || [])];
